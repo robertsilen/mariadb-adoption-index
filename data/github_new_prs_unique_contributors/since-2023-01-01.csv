@@ -1,55 +1,303 @@
 PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
-6045,,2026-10-31T13:58:57Z,drrtuy,open,Disable DuckDB here to move it into a separate repo https://github.co…,https://github.com/MariaDB/server/pull/6045
+6296,,2026-12-01T11:59:24Z,SamarthPD-21,open,MDEV-41000 LOAD_DATA fails to warn/errror if insufficient permissions on file,https://github.com/MariaDB/server/pull/6296
+6295,,2026-12-01T10:56:43Z,mariadb-TeemuOllakka,open,MDEV-42510 Galera: mariabackup and SST copy corrupt Aria tables,https://github.com/MariaDB/server/pull/6295
+6294,,2026-12-01T10:12:40Z,vaintroub,open,MDEV-23818 follow-up: main.client fails on Windows with vardir on another drive,https://github.com/MariaDB/server/pull/6294
+6293,,2026-12-01T09:58:39Z,vaintroub,open,MDEV-42549 Windows: apply autosized thread_pool_max/min_threads,https://github.com/MariaDB/server/pull/6293
+6292,MariaDB Corporation,2026-12-01T08:52:58Z,janlindstrom,open,MDEV-42442 : Cherry-pick test fixes from ES,https://github.com/MariaDB/server/pull/6292
+6291,External Contribution,2026-12-01T08:17:04Z,mehul-raj5,open,MDEV-40861 Table-rebuilding DDL on a not-up-to-date temp table resets the binlog state,https://github.com/MariaDB/server/pull/6291
+6290,External Contribution,2026-12-01T02:50:53Z,immortal-jelly,open,MDEV-40794: Dynamic Column Aggregate Name Pool Overflow,https://github.com/MariaDB/server/pull/6290
+6289,External Contribution,2026-12-01T01:01:37Z,Hayne01,open,MDEV-42658 ODKU no-op update reuses a stale auto-increment id,https://github.com/MariaDB/server/pull/6289
+6288,MariaDB Corporation,2026-11-30T20:36:45Z,vaintroub,open,MDEV-42676 Windows MSI: make the firewall exception optional,https://github.com/MariaDB/server/pull/6288
+6287,MariaDB Corporation,2026-11-30T19:33:07Z,midenok,open,MDEV-42662 CREATE TABLE with extra2 data over 64K hits assertion in extra2_write_len(),https://github.com/MariaDB/server/pull/6287
+6286,MariaDB Corporation,2026-11-30T18:30:24Z,ayurchen,open,MDEV-25025 preserve error message in output,https://github.com/MariaDB/server/pull/6286
+6285,External Contribution,2026-11-30T18:06:35Z,bonnie365,open,"MDEV-42603: Do not treat FIELD(), INTERVAL(), etc. as null-rejecting",https://github.com/MariaDB/server/pull/6285
+6284,MariaDB Corporation,2026-11-30T17:33:03Z,mariadb-ReneRamirez,open,MDEV-42379 SQL service leaks the results of a failed query and of a closed connection,https://github.com/MariaDB/server/pull/6284
+6283,MariaDB Corporation,2026-11-30T17:12:12Z,mariadb-RexJohnston,open,MDEV-29527 Crash in ha_s3::discover_check_version on partitioned table,https://github.com/MariaDB/server/pull/6283
+6282,MariaDB Corporation,2026-11-30T17:10:44Z,mariadb-RexJohnston,closed,MDEV-29527 Crash in ha_s3::discover_check_version on partitioned table,https://github.com/MariaDB/server/pull/6282
+6281,MariaDB Corporation,2026-11-30T16:22:36Z,FooBarrior,open,MDEV-40410 follow-up: also fix TSan build for Clang < 22,https://github.com/MariaDB/server/pull/6281
+6280,MariaDB Corporation,2026-11-30T15:45:40Z,vaintroub,open,MDEV-42338 macOS: treat the Homebrew include directory as system,https://github.com/MariaDB/server/pull/6280
+6279,MariaDB Corporation,2026-11-30T15:42:43Z,vaintroub,closed,MDEV-42338 macOS: treat the Homebrew include directory as system,https://github.com/MariaDB/server/pull/6279
+6278,MariaDB Corporation,2026-11-30T14:11:53Z,janlindstrom,closed,MDEV-42565 Galera test failure on galera_3nodes.galera_duplicate_prim…,https://github.com/MariaDB/server/pull/6278
+6277,MariaDB Corporation,2026-11-30T13:06:52Z,mariadb-TafzeelShams,open,MDEV-42647 : Non-core dictionary tables not loaded with innodb_force_recovery=6,https://github.com/MariaDB/server/pull/6277
+6276,MariaDB Foundation,2026-11-30T08:57:36Z,MooSayed1,open,MDEV-40588 use-of-uninitialized-value in Field_blob::cached(bool*),https://github.com/MariaDB/server/pull/6276
+6275,MariaDB Corporation,2026-11-30T08:54:13Z,drrtuy,open,MTR tests were stored in an unreachable directory.,https://github.com/MariaDB/server/pull/6275
+6274,MariaDB Corporation,2026-11-30T06:12:57Z,janlindstrom,open,MDEV-42396 Setting wsrep_slave_threads while an applier thread exits …,https://github.com/MariaDB/server/pull/6274
+6273,MariaDB Corporation,2026-11-29T23:05:36Z,ayurchen,closed,"MDEV-41902 Dynamic SET GLOBAL wsrep_cluster_address='gcomm://' leaves wsrep_new_cluster stuck, so a later real address bootstraps instead of joining",https://github.com/MariaDB/server/pull/6273
+6272,MariaDB Foundation,2026-11-29T20:49:40Z,svoj,open,"MDEV-36100 - AI_EMBED(source[, server])",https://github.com/MariaDB/server/pull/6272
+6271,External Contribution,2026-11-29T14:28:36Z,LoayTarek5,open,MDEV-38504 Server crashes when setting a column default value to oracle sql_mode,https://github.com/MariaDB/server/pull/6271
+6270,MariaDB Corporation,2026-11-29T10:08:41Z,ayurchen,closed,MDEV-41907 mask sensitive data in the statements logged by wsrep.,https://github.com/MariaDB/server/pull/6270
+6269,External Contribution,2026-11-29T04:44:40Z,Aaravkhanal,closed,MDEV-42280 main.x509_oneline_separators skip message is confusing,https://github.com/MariaDB/server/pull/6269
+6268,External Contribution,2026-11-28T21:30:33Z,xnervwang,open,MDEV-41969 Compound ALTER TABLE drops the implicit NULL default from a nullable column,https://github.com/MariaDB/server/pull/6268
+6267,External Contribution,2026-11-28T19:54:30Z,Diyan4444,open,"MDEV-42539 UPDATE of a CSV row to over 2 GB fails with Errcode 14, and the row is lost",https://github.com/MariaDB/server/pull/6267
+6266,External Contribution,2026-11-28T18:05:25Z,itzanway,open,MDEV-42161: remove limitations from I_S streaming optimization,https://github.com/MariaDB/server/pull/6266
+6265,External Contribution,2026-11-28T15:28:37Z,SamarthPD-21,open,MDEV-21782 lower_case_table_names system variable's usage message nee…,https://github.com/MariaDB/server/pull/6265
+6264,External Contribution,2026-11-28T09:24:30Z,shaurya212121,open,MDEV-42268 Fix CHR(NULL) returning empty string in views and generated coloumns ,https://github.com/MariaDB/server/pull/6264
+6263,External Contribution,2026-11-28T05:13:07Z,Rabari9999,open,MDEV-42384 caching_sha2_password does not check the rounds in a hash,https://github.com/MariaDB/server/pull/6263
+6262,External Contribution,2026-11-28T05:09:17Z,Hayne01,open,MDEV-42172: Reject EXCHANGE PARTITION with inconsistent key order,https://github.com/MariaDB/server/pull/6262
+6261,"MariaDB Corporation, Replication",2026-11-27T23:27:24Z,ParadoxV5,open,Cherry-pick c803b98864d to 12.3,https://github.com/MariaDB/server/pull/6261
+6260,External Contribution,2026-11-27T22:09:18Z,aquilamacedo,open,MDEV-42585 Log Debian smoke test restart failures,https://github.com/MariaDB/server/pull/6260
+6259,MariaDB Corporation,2026-11-27T18:38:08Z,KhaledR57,open,MDEV-10584 Obscure plain text passwords from server logs,https://github.com/MariaDB/server/pull/6259
+6258,External Contribution,2026-11-27T17:07:41Z,LoayTarek5,open,"MDEV-42577 JSON_SCHEMA_VALID wrong result for required, dependentRequired, dependentSchemas and patternProperties",https://github.com/MariaDB/server/pull/6258
+6257,MariaDB Corporation,2026-11-27T13:43:24Z,janlindstrom,open,10.4.35 6442,https://github.com/MariaDB/server/pull/6257
+6256,MariaDB Corporation,2026-11-27T13:30:12Z,mariadb-TafzeelShams,open,MDEV-37685 : BtrBulk compression level changes during bulk load cause index inconsistency,https://github.com/MariaDB/server/pull/6256
+6255,MariaDB Corporation,2026-11-27T13:03:20Z,dr-m,open,MDEV-42500 WIP: BACKUP SERVER streaming using the client protocol,https://github.com/MariaDB/server/pull/6255
+6254,External Contribution,2026-11-27T12:50:51Z,LoayTarek5,open,MDEV-39633 Incorrect result of JSON_SCHEMA_VALID,https://github.com/MariaDB/server/pull/6254
+6253,MariaDB Corporation,2026-11-27T12:40:28Z,midenok,open,"MDEV-41643, MDEV-41644, MDEV-41645: temporal to_string() on out of memory, huge INTERVAL values, history partition limit",https://github.com/MariaDB/server/pull/6253
+6252,MariaDB Corporation,2026-11-27T08:54:12Z,vaintroub,closed,Fix 11.8 build with system PCRE2 on FreeBSD,https://github.com/MariaDB/server/pull/6252
+6251,MariaDB Corporation,2026-11-27T08:26:12Z,janlindstrom,closed,MDEV-42493 : Galera test failure on galera_toi_definer_check,https://github.com/MariaDB/server/pull/6251
+6250,MariaDB Corporation,2026-11-27T08:09:50Z,janlindstrom,open,MDEV-42061 BF immunity of local sessions with wsrep_on = OFF,https://github.com/MariaDB/server/pull/6250
+6249,MariaDB Corporation,2026-11-27T07:50:55Z,mariadb-PranavTiwari,open,DRAFT | Add support for CHARACTER SET ANY_CS and CHARACTER SET var%CHARSET,https://github.com/MariaDB/server/pull/6249
+6248,External Contribution,2026-11-26T22:42:58Z,gengtianuiowa,open,MDEV-41898 JSON_VALID accepts a number with an empty exponent ('1e') inside arrays and objects,https://github.com/MariaDB/server/pull/6248
+6247,MariaDB Corporation,2026-11-26T22:06:55Z,vaintroub,closed,MDEV-42338 follow-up: fix build with OpenSSL 4.1.0 and clang,https://github.com/MariaDB/server/pull/6247
+6246,MariaDB Foundation,2026-11-26T20:03:14Z,MooSayed1,open,MDEV-32747 MSAN/Valgrind errors in partition_info::print_no_partition_found upon ER_DATA_OVERFLOW,https://github.com/MariaDB/server/pull/6246
+6245,External Contribution,2026-11-26T19:35:05Z,xnervwang,open,MDEV-41970 EXCHANGE PARTITION rejects matching DATE_FORMAT generated columns with error 1736,https://github.com/MariaDB/server/pull/6245
+6244,External Contribution,2026-11-26T18:53:59Z,xnervwang,closed,MDEV-41651 mariadb_dyncol_list_named() leaks the result array when a column name cannot be read,https://github.com/MariaDB/server/pull/6244
+6243,External Contribution,2026-11-26T18:36:24Z,FarihaIS,open,MDEV-41877 Partition function error still writes the row on MyISAM,https://github.com/MariaDB/server/pull/6243
+6242,MariaDB Corporation,2026-11-26T18:13:55Z,andrelkin,open,Draft: MDEV-42515: Parallel slave deadlocks with BACKUP STAGE BLOCK_COMMIT,https://github.com/MariaDB/server/pull/6242
+6241,MariaDB Corporation,2026-11-26T16:17:38Z,Olernov,open,MDEV-40439 Evaluate cheap subconditions before expensive ones in WHER…,https://github.com/MariaDB/server/pull/6241
+6240,External Contribution,2026-11-26T09:08:57Z,mehul-raj5,open,MDEV-40860 INSERT/REPLACE ... SELECT into temporary table may cause silent master/slave divergence,https://github.com/MariaDB/server/pull/6240
+6239,MariaDB Corporation,2026-11-26T08:12:31Z,janlindstrom,open,MDEV-42497 Galera test failure on galera_sr_nonPK_and_PA,https://github.com/MariaDB/server/pull/6239
+6238,External Contribution,2026-11-26T07:32:58Z,immortal-jelly,closed,MDEV-40794: Dynamic Column Aggregate Name Pool Overflow,https://github.com/MariaDB/server/pull/6238
+6237,MariaDB Corporation,2026-11-26T07:28:00Z,hemantdangi-gc,open,MDEV-42492: galera_sst_mariabackup_plugin_dir asserts a non-portable match count,https://github.com/MariaDB/server/pull/6237
+6236,MariaDB Corporation,2026-11-26T06:44:33Z,janlindstrom,closed,MDEV-42493 : Galera test failure on galera_toi_definer_check,https://github.com/MariaDB/server/pull/6236
+6235,MariaDB Corporation,2026-11-26T05:41:56Z,hemantdangi-gc,closed,MDEV-42492: galera_sst_mariabackup_plugin_dir asserts a non-portable match count,https://github.com/MariaDB/server/pull/6235
+6234,External Contribution,2026-11-26T04:13:51Z,Hayne01,open,MDEV-42453 Stack-buffer-overflow write in dynamic-column backwritenum on numeric key ≥ 7 digits,https://github.com/MariaDB/server/pull/6234
+6233,External Contribution,2026-11-26T01:41:01Z,immortal-jelly,closed,MDEV-40794: Dynamic Column Aggregate Name Pool Overflow,https://github.com/MariaDB/server/pull/6233
+6232,MariaDB Corporation,2026-11-26T00:46:45Z,vaintroub,open,"CI: Windows ARM64 - cache winflexbison3, tolerate choco failures, use RUNNER_TEMP",https://github.com/MariaDB/server/pull/6232
+6231,MariaDB Corporation,2026-11-25T21:08:21Z,iMineLink,open,MDEV-21725 Log page reorganization as the ranges by which records moved,https://github.com/MariaDB/server/pull/6231
+6230,External Contribution,2026-11-25T20:12:34Z,xnervwang,open,MDEV-41924 Large ORDER BY and GROUP BY positions wrap to valid columns or truncated diagnostics,https://github.com/MariaDB/server/pull/6230
+6229,External Contribution,2026-11-25T17:04:53Z,mehul-raj5,closed,MDEV-42243 SIGSEGV in Item_sp::init_result_field() when a procedure is called a second time after the first call failed on a ROW TYPE OF return type,https://github.com/MariaDB/server/pull/6229
+6228,External Contribution,2026-11-25T13:12:40Z,Aaravkhanal,open,"MDEV-42371 LEAD() and LAG() read an offset of 2^63 or more as negative: LEAD(id, 18446744073709551614) returns the value two rows back",https://github.com/MariaDB/server/pull/6228
+6227,External Contribution,2026-11-25T13:12:39Z,Aaravkhanal,open,MDEV-42262 mariadb-binlog --convert-engine-binlog: add a warning when the input .ibb files are not contiguous,https://github.com/MariaDB/server/pull/6227
+6226,External Contribution,2026-11-25T13:12:39Z,Aaravkhanal,open,MDEV-42443 CYCLE clause incorrectly reports an existing column as unknown when column order differs from CTE output,https://github.com/MariaDB/server/pull/6226
+6225,MariaDB Corporation,2026-11-25T12:27:41Z,janlindstrom,closed,"MDEV-42444 mariabackup SST fails with ""Donor does not know my secret!""",https://github.com/MariaDB/server/pull/6225
+6224,MariaDB Corporation,2026-11-25T10:36:15Z,iMineLink,closed,MDEV-42454 Assertion buf_fix_count(state) <= 2 with read-ahead,https://github.com/MariaDB/server/pull/6224
+6223,MariaDB Corporation,2026-11-25T09:43:23Z,Thirunarayanan,open,MDEV-38252 Fail online ALTER TABLE when DML cannot read a page of the table,https://github.com/MariaDB/server/pull/6223
+6222,MariaDB Corporation,2026-11-25T09:34:38Z,hemantdangi-gc,closed,MDEV-42446: Galera test failure on galera_sst_mariabackup_plugin_dir,https://github.com/MariaDB/server/pull/6222
+6221,MariaDB Corporation,2026-11-25T08:36:01Z,sjaakola,closed,MDEV-42420 Use two applier threads in tests that pause the applier,https://github.com/MariaDB/server/pull/6221
+6220,MariaDB Corporation,2026-11-25T06:50:19Z,Thirunarayanan,open,"MDEV-42382 ALTER IGNORE TABLE ADD PRIMARY KEY removes every row of a duplicate group, not just the extra rows",https://github.com/MariaDB/server/pull/6220
+6219,MariaDB Corporation,2026-11-25T06:13:35Z,dr-m,closed,MDEV-42354 SET GLOBAL innodb_log_file_size=OFF may break recovery,https://github.com/MariaDB/server/pull/6219
+6218,MariaDB Foundation,2026-11-25T04:47:21Z,grooverdan,open,MDEV-42438: RPM - wsrep sst scripts depend on openssl,https://github.com/MariaDB/server/pull/6218
+6217,MariaDB Corporation,2026-11-24T23:02:39Z,ayurchen,open,MGL-301 Add MTR tests and fix error reporting,https://github.com/MariaDB/server/pull/6217
+6216,External Contribution,2026-11-24T22:10:29Z,SamarthPD-21,closed,"MDEV-21780 event_scheduler system variable's usage message doesn't mention the possible value ""ORIGINAL""",https://github.com/MariaDB/server/pull/6216
+6215,"External Contribution, Replication",2026-11-24T21:37:49Z,omda777,open,MDEV-41142: Deprecate rpl_semi_sync_master_trace_level and rpl_semi_sync_slave_trace_level,https://github.com/MariaDB/server/pull/6215
+6214,External Contribution,2026-11-24T21:35:31Z,arcivanov,open,MDEV-37347 SKIP LOCKED at lock wait timeout 0 rolls back the transaction,https://github.com/MariaDB/server/pull/6214
+6213,External Contribution,2026-11-24T20:44:33Z,aquilamacedo,open,"MDEV-42362, MDEV-42466 Fix lotofstack JSON_TABLE test on armhf and Windows threadpool stack reserve",https://github.com/MariaDB/server/pull/6213
+6212,External Contribution,2026-11-24T16:39:23Z,itzanway,open,MDEV-41397: Fix SHOW INDEX crash on DuckDB tables with keys,https://github.com/MariaDB/server/pull/6212
+6211,MariaDB Corporation,2026-11-24T12:34:37Z,Thirunarayanan,open,  MDEV-37708 Assertion `!trx->is_bulk_insert()' failed or HA_ERR_KEY_NOT_FOUND,https://github.com/MariaDB/server/pull/6211
+6210,MariaDB Corporation,2026-11-24T11:43:59Z,KhaledR57,open,MDEV-31844 PS ALTER crashes after character_set_collations change,https://github.com/MariaDB/server/pull/6210
+6209,MariaDB Corporation,2026-11-24T11:22:48Z,sjaakola,closed,MDEV-42383 sporadic hangs with galera_sr.mysql-wsrep#215 test,https://github.com/MariaDB/server/pull/6209
+6208,External Contribution,2026-11-24T10:12:33Z,Shudapp,open,MDEV-10436 non-deterministic vcol does not force rbr,https://github.com/MariaDB/server/pull/6208
+6207,MariaDB Corporation,2026-11-24T06:15:59Z,mariadb-YuchenPei,open,TODO-6441 MVI non-optimizer fixes,https://github.com/MariaDB/server/pull/6207
+6206,MariaDB Corporation,2026-11-24T04:02:10Z,mariadb-PranavTiwari,open,MDEV-41151 SF erroneously caches an anchored return data type,https://github.com/MariaDB/server/pull/6206
+6205,MariaDB Corporation,2026-11-24T04:01:05Z,mariadb-ReneRamirez,open,MDEV-41962 Fallback SQL parser for vendor-dialect statements offloaded to an external analytical engine,https://github.com/MariaDB/server/pull/6205
+6204,MariaDB Corporation,2026-11-24T03:50:37Z,mariadb-ReneRamirez,closed,MDEV-42380 Assertion in Field::move_field_offset() on multi-table UPDATE of a table with a BEFORE UPDATE trigger,https://github.com/MariaDB/server/pull/6204
+6203,MariaDB Corporation,2026-11-24T03:50:34Z,mariadb-ReneRamirez,closed,MDEV-42379 SQL service leaks the results of a failed query and of a closed connection,https://github.com/MariaDB/server/pull/6203
+6202,MariaDB Foundation,2026-11-24T02:16:50Z,MooSayed1,closed,MDEV-40351 MSAN: use-of-uninitialized-value in escape_string_hide_pas…,https://github.com/MariaDB/server/pull/6202
+6201,External Contribution,2026-11-23T22:59:59Z,felipehertzer,open,"MDEV-37559 MDEV-42375 MDEV-42376 MHNSW: exact visited set, search statistics kept across cache resets, reachable pruned nodes",https://github.com/MariaDB/server/pull/6201
+6200,External Contribution,2026-11-23T21:57:49Z,xnervwang,open,MDEV-41929 NULLIF-wrapped integer multiplication reports VARCHAR(3) for the value 9801,https://github.com/MariaDB/server/pull/6200
+6199,MariaDB Corporation,2026-11-23T12:23:47Z,mariadb-andrzejjarzabek,closed,MDEV-31956 SSD based InnoDB buffer pool extension,https://github.com/MariaDB/server/pull/6199
+6198,External Contribution,2026-11-23T11:23:54Z,kg290,open,MDEV-42322 FORMAT_BYTES() and FORMAT_PICO_TIME() return a NUL byte instead of the last character for a negative value with a three-digit exponent: FORMAT_BYTES(-1e125) = '-8.67e+106 Ei\0',https://github.com/MariaDB/server/pull/6198
+6197,MariaDB Corporation,2026-11-23T10:58:51Z,mariadb-andrzejjarzabek,open,MDEV-31956 SSD based InnoDB buffer pool extension,https://github.com/MariaDB/server/pull/6197
+6196,MariaDB Corporation,2026-11-23T08:52:41Z,janlindstrom,closed,MDEV-42367 : Galera test failure on galera_as_slave_wsrep_error,https://github.com/MariaDB/server/pull/6196
+6195,External Contribution,2026-11-23T07:04:42Z,Diyan4444,open,"MDEV-42361 Assertion `0' failed in Item_param::can_return_value() on PREPARE of JSON_ARRAY_INTERSECT(?, 1) or JSON_OBJECT_FILTER_KEYS(1, ?) (the defect of MDEV-31599, fixed there for JSON_SCHEMA_VALID only)",https://github.com/MariaDB/server/pull/6195
+6194,External Contribution,2026-11-23T06:26:33Z,Rabari9999,closed,MDEV-42357 Slave fails to uncompress small compressed row events,https://github.com/MariaDB/server/pull/6194
+6193,MariaDB Corporation,2026-11-23T06:26:32Z,bsrikanth-mariadb,open,MDEV-38303: Stop scanning early when an aggregate HAVING cannot become true,https://github.com/MariaDB/server/pull/6193
+6192,External Contribution,2026-11-22T10:39:46Z,kg290,open,"MDEV-42268 CHR(NULL) returns an empty string instead of NULL in a view or a generated column, because CHR() is printed as CHAR(... USING ...)",https://github.com/MariaDB/server/pull/6192
+6191,External Contribution,2026-11-21T17:03:35Z,kg290,open,MDEV-42322 FORMAT_BYTES() and FORMAT_PICO_TIME() return a NUL byte instead of the last character for a negative value with a three-digit exponent: FORMAT_BYTES(-1e125) = '-8.67e+106 Ei\0',https://github.com/MariaDB/server/pull/6191
+6190,External Contribution,2026-11-21T14:25:31Z,mehul-raj5,open,"MDEV-42344 Online ALTER TABLE (ALGORITHM=COPY, LOCK=NONE, the default): a statement that fails in a concurrent transaction is rolled back in InnoDB, but the rows it had already logged are applied to the new table at COMMIT; committed rows get deleted",https://github.com/MariaDB/server/pull/6190
+6189,External Contribution,2026-11-21T04:00:17Z,xnervwang,open,MDEV-41935 STR_TO_DATE returns NULL only when en_US locale is omitted under utf8mb4_bin,https://github.com/MariaDB/server/pull/6189
+6188,MariaDB Corporation,2026-11-20T19:40:49Z,dr-m,closed,MDEV-42350 innodb_log_archive=ON recovery fails at the end of the log file,https://github.com/MariaDB/server/pull/6188
+6187,MariaDB Corporation,2026-11-20T17:12:00Z,mariadb-RexJohnston,open,MDEV-42318 InnoDB range estimate doubled for ranges wider than 9 leaf…,https://github.com/MariaDB/server/pull/6187
+6186,External Contribution,2026-11-20T14:08:35Z,nicosp,open,MDEV-42356: Purge leaves records and pages behind in a SPATIAL INDEX,https://github.com/MariaDB/server/pull/6186
+6185,MariaDB Foundation,2026-11-20T10:10:37Z,gkodinov,closed,MDEV-42349: my_json_writer-t.cc fails to compile on MacOSX/clang under maintainer_mode,https://github.com/MariaDB/server/pull/6185
+6184,External Contribution,2026-11-20T07:45:36Z,nicosp,open,MDEV-42351: SPATIAL INDEX search returns wrong results when pages are merged or discarded,https://github.com/MariaDB/server/pull/6184
+6183,MariaDB Corporation,2026-11-20T06:24:08Z,mariadb-YuchenPei,closed,MDEV-25848 MVI non-optimizer fixes,https://github.com/MariaDB/server/pull/6183
+6182,"MariaDB Foundation, Replication",2026-11-20T01:33:19Z,MooSayed1,open,"MDEV-40402 use-of-uninitialized-value in reload_acl_and_cache(THD*, u…",https://github.com/MariaDB/server/pull/6182
+6181,External Contribution,2026-11-19T21:14:19Z,nicosp,open,MDEV-42352: Waiting predicate lock is freed when a SPATIAL INDEX page is discarded,https://github.com/MariaDB/server/pull/6181
+6180,External Contribution,2026-11-19T18:03:10Z,Rabari9999,open,MDEV-42279 LIKE '%literal%' misses matches on single-byte charsets,https://github.com/MariaDB/server/pull/6180
+6179,External Contribution,2026-11-19T17:52:15Z,xnervwang,open,MDEV-41936 TO_DATE accepts conflicting AD and BC era elements instead of rejecting the format,https://github.com/MariaDB/server/pull/6179
+6178,External Contribution,2026-11-19T16:37:51Z,nicosp,open,MDEV-26123 Using Spatial Indexes results in Update locks cannot be acquired during a READ UNCOMMITTED transaction,https://github.com/MariaDB/server/pull/6178
+6177,External Contribution,2026-11-19T15:28:51Z,nicosp,open,MDEV-42355: Locking read of a SPATIAL INDEX may miss records after a lock wait,https://github.com/MariaDB/server/pull/6177
+6176,External Contribution,2026-11-19T14:49:30Z,Youssef-joe,closed,MDEV-42329 Assertion `(mem_root->flags & 4) == 0' failed in mysql_insert_select_prepare() on the second execution of INSERT ... VALUES ... UNION VALUES,https://github.com/MariaDB/server/pull/6176
+6175,External Contribution,2026-11-19T13:31:36Z,aquilamacedo,open,MDEV-22893 Use systemd sysusers and tmpfiles in Debian packaging,https://github.com/MariaDB/server/pull/6175
+6174,MariaDB Foundation,2026-11-19T12:17:23Z,gkodinov,open,"MDEV-42338: Treat openssl,pcre and zlib library headers as ""system""",https://github.com/MariaDB/server/pull/6174
+6173,"MariaDB Corporation, Replication",2026-11-19T12:06:37Z,andrelkin,open,MDEV-42337 no semi-sync kill of a closed connection,https://github.com/MariaDB/server/pull/6173
+6172,External Contribution,2026-11-19T06:51:01Z,Zeyadzahran,open,MDEV-40851 Fragmented Compressed Row Events Aren't Actually Compressed,https://github.com/MariaDB/server/pull/6172
+6171,External Contribution,2026-11-19T06:36:53Z,Rabari9999,open,"MDEV-42305 FORMAT(X, D) takes D modulo 2^32 before clamping it",https://github.com/MariaDB/server/pull/6171
+6170,External Contribution,2026-11-19T00:15:43Z,arcivanov,open,MDEV-42316 Do not read a stored string parameter for its repertoire,https://github.com/MariaDB/server/pull/6170
+6169,External Contribution,2026-11-18T20:29:30Z,arcivanov,open,MDEV-42316 Do not read a stored string parameter for its repertoire,https://github.com/MariaDB/server/pull/6169
+6168,External Contribution,2026-11-18T11:05:50Z,vivs24307-maker,open,MDEV-41356 Window functions lose the VECTOR type through CTAS,https://github.com/MariaDB/server/pull/6168
+6167,External Contribution,2026-11-17T20:29:36Z,xnervwang,open,MDEV-41937 TO_DATE() returns NULL for a valid format after processing a NULL format row,https://github.com/MariaDB/server/pull/6167
+6165,External Contribution,2026-11-17T12:24:50Z,Rabari9999,open,MDEV-42245 COLUMN_EXISTS() with NULL name is TRUE in WHERE/IF/CASE,https://github.com/MariaDB/server/pull/6165
+6164,External Contribution,2026-11-17T07:40:37Z,xiejing-dev,open,MDEV-40870 ANALYZE/OPTIMIZE/REPAIR on a temporary table is written to the binary log when row-based binlogging is used,https://github.com/MariaDB/server/pull/6164
+6163,External Contribution,2026-11-17T04:19:03Z,xiejing-dev,open,MDEV-31286 having without group by in exists/in subselect returns ER_BAD_FIELD_ERROR,https://github.com/MariaDB/server/pull/6163
+6162,External Contribution,2026-11-16T22:28:34Z,Rabari9999,open,MDEV-42275 Assertion in my_hash_first upon JSON_ARRAY_INTERSECT,https://github.com/MariaDB/server/pull/6162
+6161,MariaDB Foundation,2026-11-16T22:26:27Z,MooSayed1,open,MDEV-39593 Server crashes in Item_func::Item_func/Item_xpath_cast_num…,https://github.com/MariaDB/server/pull/6161
+6160,External Contribution,2026-11-16T19:37:08Z,xnervwang,open,MDEV-41922 Fractional JSON numbers evaluate as false in IF and WHERE,https://github.com/MariaDB/server/pull/6160
+6159,MariaDB Corporation,2026-11-16T18:37:39Z,mariadb-ReneRamirez,closed,MDEV-TBD3 Let SQL extension plugins keep data on the connection,https://github.com/MariaDB/server/pull/6159
+6158,MariaDB Corporation,2026-11-16T18:37:36Z,mariadb-ReneRamirez,closed,MDEV-TBD2 Run the SQL of an SQL extension handler as the client,https://github.com/MariaDB/server/pull/6158
+6157,MariaDB Corporation,2026-11-16T18:37:33Z,mariadb-ReneRamirez,closed,MDEV-41962 Add the SQL extension result service,https://github.com/MariaDB/server/pull/6157
+6156,MariaDB Corporation,2026-11-16T18:37:31Z,mariadb-ReneRamirez,closed,Fix three bugs found by the SQL extension work (MDEV-BUGFIX-1 to 3),https://github.com/MariaDB/server/pull/6156
+6155,MariaDB Corporation,2026-11-16T07:36:33Z,janlindstrom,closed,MDEV-42284 fix galera_sr.mysql-wsrep#215 ER_LOCK_WAIT_TIMEOUT,https://github.com/MariaDB/server/pull/6155
+6154,MariaDB Foundation,2026-11-16T00:07:47Z,MooSayed1,closed,MDEV-40520 SHOW STATUS triggers MSAN use-of-uninitialized-value in ge…,https://github.com/MariaDB/server/pull/6154
+6153,External Contribution,2026-11-15T07:20:05Z,Youssef-joe,open,MDEV-42267 ST_DISTANCE() returns NULL for an invalid geometry but is not marked nullable,https://github.com/MariaDB/server/pull/6153
+6152,External Contribution,2026-11-15T01:10:49Z,xnervwang,open,MDEV-41966 Associative-array record member assignment is lost after assigning the record NULL,https://github.com/MariaDB/server/pull/6152
+6151,External Contribution,2026-11-15T01:10:48Z,xnervwang,open,MDEV-41975 Oracle outer-join rewrite returns the wrong row for ISNULL on a nullable table,https://github.com/MariaDB/server/pull/6151
+6150,External Contribution,2026-11-14T17:03:03Z,mehul-raj5,open,"MDEV-42246 Assertion `0' failed in Protocol::end_statement() on SELECT TO_NUMBER(NULL, NULL)",https://github.com/MariaDB/server/pull/6150
+6149,External Contribution,2026-11-14T15:51:57Z,shaurya212121,open,MDEV-24702 Add CHARINDEX as alias for LOCATE,https://github.com/MariaDB/server/pull/6149
+6148,External Contribution,2026-11-14T12:01:28Z,omda777,open,MDEV-41942 CHECK TABLE EXTENDED validates InnoDB field lengths,https://github.com/MariaDB/server/pull/6148
+6147,External Contribution,2026-11-14T04:53:54Z,chaitanya-bhardwaj,open,MDEV-42240 Handle empty strings before case conversion,https://github.com/MariaDB/server/pull/6147
+6146,"MariaDB Corporation, Replication",2026-11-13T22:15:16Z,ParadoxV5,open,MDEV-21322 Report Slave Progress to the Master,https://github.com/MariaDB/server/pull/6146
+6145,MariaDB Foundation,2026-11-13T17:45:04Z,MooSayed1,closed,"MDEV-40423 use-of-uninitialized-value in Gis_point::get_data_as_wkt(String*, char const**) const",https://github.com/MariaDB/server/pull/6145
+6144,MariaDB Corporation,2026-11-13T16:38:21Z,vaintroub,closed,"MDEV-42258: Windows ignores large --back-log, simultaneous connects are refused",https://github.com/MariaDB/server/pull/6144
+6143,External Contribution,2026-11-13T16:11:05Z,mehul-raj5,open,MDEV-42239 JSON_EQUALS() with a NULL argument is accepted by WHERE / IF / CASE although its value is NULL,https://github.com/MariaDB/server/pull/6143
+6142,External Contribution,2026-11-13T14:20:03Z,GoldenEmperor1177,open,MDEV-42289: DuckDB: disable remote access by default,https://github.com/MariaDB/server/pull/6142
+6141,MariaDB Corporation,2026-11-13T13:38:33Z,mariadb-ReneRamirez,closed,MDEV-41962 Fallback SQL parser for vendor-dialect statements offloaded to an external analytical engine,https://github.com/MariaDB/server/pull/6141
+6140,MariaDB Corporation,2026-11-13T10:15:49Z,janlindstrom,closed,MDEV-42234 : Galera test failure on galera.galera_ws_datatypes,https://github.com/MariaDB/server/pull/6140
+6139,MariaDB Corporation,2026-11-13T06:46:56Z,hemantdangi-gc,closed,MDEV-42231: galera_sst_check_port_ancestry fails on noexec vardir,https://github.com/MariaDB/server/pull/6139
+6138,MariaDB Corporation,2026-11-13T06:16:48Z,janlindstrom,open,Knielsen mdev41658 galera mark start commit,https://github.com/MariaDB/server/pull/6138
+6137,MariaDB Corporation,2026-11-13T03:26:39Z,mariadb-YuchenPei,closed,MDEV-42208 Do not consider direct update for UPDATE ... RETURNING ...,https://github.com/MariaDB/server/pull/6137
+6136,MariaDB Corporation,2026-11-12T17:54:33Z,sjaakola,closed,MDEV-41597: GRANT ROLE is replicated before the privilege check,https://github.com/MariaDB/server/pull/6136
+6135,MariaDB Corporation,2026-11-12T13:26:47Z,sanja-byelkin,open,MDEV-41843 Forcing rotation of Aria log files,https://github.com/MariaDB/server/pull/6135
+6134,MariaDB Corporation,2026-11-12T13:00:22Z,spetrunia,open,MDEV-42216: Optimizer Trace shows INSUFFICIENT_PRIVILEGES for sequences,https://github.com/MariaDB/server/pull/6134
+6133,MariaDB Corporation,2026-11-12T09:18:40Z,hemantdangi-gc,closed,MDEV-41388: Avoid causal-wait timeout in galera.MDEV-34117,https://github.com/MariaDB/server/pull/6133
+6132,MariaDB Corporation,2026-11-12T09:12:58Z,hemantdangi-gc,closed,MDEV-41388: Avoid causal-wait timeout in galera.MDEV-34117,https://github.com/MariaDB/server/pull/6132
+6131,External Contribution,2026-11-12T07:13:01Z,mehul-raj5,open,MDEV-29315 Add non-ambiguous alias for 'ALL' in RESET SLAVE ALL,https://github.com/MariaDB/server/pull/6131
+6130,MariaDB Foundation,2026-11-12T06:10:18Z,grooverdan,closed,MDEV-41008 main.x509_oneline_separators test stabilization,https://github.com/MariaDB/server/pull/6130
+6129,MariaDB Corporation,2026-11-11T21:03:23Z,vaintroub,closed,"MDEV-42049 MTR server-cert.pem has no DNS SAN, fails on OpenSSL 4.1",https://github.com/MariaDB/server/pull/6129
+6128,MariaDB Corporation,2026-11-11T20:16:02Z,KhaledR57,open,MDEV-38466 SIGSEGV in is_supported_parser_charset on EXECUTE,https://github.com/MariaDB/server/pull/6128
+6127,MariaDB Corporation,2026-11-11T17:11:58Z,bsrikanth-mariadb,closed,MDEV-42186: Info leak with optimizer_replay_context,https://github.com/MariaDB/server/pull/6127
+6126,External Contribution,2026-11-11T15:47:22Z,SamarthPD-21,open,MDEV-17870 Opened_streams status variable is missing,https://github.com/MariaDB/server/pull/6126
+6125,MariaDB Corporation,2026-11-11T12:47:11Z,mariadb-SusilBehera,closed,MDEV-41446 rpl.rpl_fragment_row_event_main: wait for binlog checkpoint,https://github.com/MariaDB/server/pull/6125
+6124,MariaDB Corporation,2026-11-11T10:16:47Z,mariadb-TafzeelShams,open,MDEV-41719 : SIGSEGV in dict_load_virtual_col() with innodb_force_recovery=6,https://github.com/MariaDB/server/pull/6124
+6123,MariaDB Corporation,2026-11-11T05:00:38Z,janlindstrom,closed,Fix mdev_31342 test case by disabling test on protocol tests,https://github.com/MariaDB/server/pull/6123
+6122,"MariaDB Corporation, Replication",2026-11-10T18:40:08Z,andrelkin,closed,MDEV-42004 STOP SLAVE waits for slave_net_timeout when master is unre…,https://github.com/MariaDB/server/pull/6122
+6121,MariaDB Corporation,2026-11-10T17:51:55Z,spetrunia,closed,"MDEV-42044: I_S.OPTIMIZER_CONTEXT exposes rows, DDL and statistics ...",https://github.com/MariaDB/server/pull/6121
+6120,MariaDB Corporation,2026-11-10T17:31:47Z,iMineLink,closed,MDEV-21725 Log page reorganization as the ranges by which records moved,https://github.com/MariaDB/server/pull/6120
+6119,"MariaDB Corporation, Replication",2026-11-10T14:57:57Z,andrelkin,closed,MDEV-42004 STOP SLAVE waits for slave_net_timeout when master is unre…,https://github.com/MariaDB/server/pull/6119
+6118,MariaDB Corporation,2026-11-10T13:50:54Z,DaveGosselin-MariaDB,closed,MDEV-42078:  Map macOS errno 63 in main.create_notembedded,https://github.com/MariaDB/server/pull/6118
+6117,MariaDB Foundation,2026-11-10T11:25:30Z,gkodinov,closed,MDEV-42175: use uint128 WolfSSL optimizations where available,https://github.com/MariaDB/server/pull/6117
+6116,External Contribution,2026-11-10T10:47:53Z,shaurya212121,open,MDEV-41375 Fix format_length() for multi-byte character sets,https://github.com/MariaDB/server/pull/6116
+6115,MariaDB Corporation,2026-11-10T10:42:49Z,janlindstrom,closed,MDEV-40150 fix galera.mdev-36554 ER_NO_SUCH_TABLE race,https://github.com/MariaDB/server/pull/6115
+6114,External Contribution,2026-11-10T09:07:14Z,kjarir,open,MDEV-13645 JSON_QUOTE() returns NULL for numeric arguments,https://github.com/MariaDB/server/pull/6114
+6113,MariaDB Corporation,2026-11-10T08:21:13Z,janlindstrom,closed,MDEV-41165: use I_S fast path with max_statement_time,https://github.com/MariaDB/server/pull/6113
+6112,MariaDB Corporation,2026-11-10T08:08:09Z,janlindstrom,closed,MDEV-41998 fix galera.mdev-41075: RESET MASTER races ER_BINLOG_IN_USE,https://github.com/MariaDB/server/pull/6112
+6111,MariaDB Corporation,2026-11-10T07:40:46Z,janlindstrom,closed,MDEV-41926 : galera_mdev_31517 times out: mariadbd gets stuck,https://github.com/MariaDB/server/pull/6111
+6110,MariaDB Corporation,2026-11-10T07:31:59Z,janlindstrom,closed,MDEV-42141 tolerate ER_NO_SUCH_TABLE in GCF-1018B's reap,https://github.com/MariaDB/server/pull/6110
+6109,MariaDB Corporation,2026-11-10T07:18:41Z,janlindstrom,closed,MDEV-42140 require galera >= 26.4.29 in galera_wsrep_schema_detached,https://github.com/MariaDB/server/pull/6109
+6108,MariaDB Corporation,2026-11-10T05:53:29Z,mariadb-TafzeelShams,open,MDEV-39647: Deleted Virtual secondary records might never get purged  and cause table bloating,https://github.com/MariaDB/server/pull/6108
+6107,MariaDB Corporation,2026-11-10T00:03:28Z,vaintroub,closed,MDEV-42164 mariadb-import --use-threads can kill its own connection,https://github.com/MariaDB/server/pull/6107
+6106,MariaDB Corporation,2026-11-09T16:27:51Z,hemantdangi-gc,closed,MDEV-42122: check_port() must verify the listener is our own,https://github.com/MariaDB/server/pull/6106
+6104,MariaDB Corporation,2026-11-09T12:40:39Z,janlindstrom,closed,MDEV-42139 fix spurious wakeup in gu_debug_sync_wait(),https://github.com/MariaDB/server/pull/6104
+6102,MariaDB Corporation,2026-11-09T10:39:50Z,valbok,open,MDEV-42143 Local connection leaks result set MEM_ROOT on error after rows were sent,https://github.com/MariaDB/server/pull/6102
+6101,MariaDB Corporation,2026-11-09T10:01:29Z,iMineLink,closed,MDEV-42040 Recovery ignores failure to apply log to a new page,https://github.com/MariaDB/server/pull/6101
+6100,External Contribution,2026-11-09T08:58:38Z,Naman-608,open,MDEV-21386 PURGE BINARY LOGS should raise a warning if binary logging is disabled,https://github.com/MariaDB/server/pull/6100
+6099,MariaDB Foundation,2026-11-09T01:57:57Z,grooverdan,open,MDEV-42207 viossl: OpenSSL 4.0 compatibility,https://github.com/MariaDB/server/pull/6099
+6098,MariaDB Foundation,2026-11-09T01:12:56Z,grooverdan,closed,MDEV-35635: correct test failure main.start_slave_until,https://github.com/MariaDB/server/pull/6098
+6097,MariaDB Foundation,2026-11-08T23:46:25Z,grooverdan,closed,oqgraph: clang 23 warning unused-but-set-global,https://github.com/MariaDB/server/pull/6097
+6096,MariaDB Corporation,2026-11-08T18:20:21Z,ayurchen,closed,MDEV-41851 register cache manager with SAVEPOINT handler list,https://github.com/MariaDB/server/pull/6096
+6095,MariaDB Corporation,2026-11-08T11:58:25Z,ayurchen,closed,MDEV-41851 register cache manager with SAVEPOINT handler list,https://github.com/MariaDB/server/pull/6095
+6094,MariaDB Corporation,2026-11-08T09:58:47Z,hemantdangi-gc,closed,MDEV-42122: check_port() must verify the listener is our own,https://github.com/MariaDB/server/pull/6094
+6093,External Contribution,2026-11-08T01:04:03Z,rhelmot,open,Fix flag passthru for duckdb cross-compilation,https://github.com/MariaDB/server/pull/6093
+6092,External Contribution,2026-11-07T01:22:54Z,Rabari9999,open,MDEV-42118 Fix mysqltest comment prefix parsing,https://github.com/MariaDB/server/pull/6092
+6091,MariaDB Corporation,2026-11-07T01:20:58Z,vaintroub,closed,MDEV-30836 postfix - MTR hangs on Windows after warnings in the log at shutdown,https://github.com/MariaDB/server/pull/6091
+6090,MariaDB Corporation,2026-11-06T10:13:23Z,hemantdangi-gc,closed,MDEV-41158: authenticate the mariabackup SST backup-data stream too,https://github.com/MariaDB/server/pull/6090
+6089,MariaDB Corporation,2026-11-06T09:33:18Z,spetrunia,closed,MDEV-38274: Unexpectedly large pages_read_count in main.analyze_stmt_…,https://github.com/MariaDB/server/pull/6089
+6088,External Contribution,2026-11-06T09:19:51Z,SamarthPD-21,open,MDEV-11326 Add status variable: Executed_functions,https://github.com/MariaDB/server/pull/6088
+6087,MariaDB Corporation,2026-11-06T08:18:37Z,hemantdangi-gc,closed,MDEV-42091: mariabackup --prepare must not trust plugin_dir from backup-my.cnf,https://github.com/MariaDB/server/pull/6087
+6086,MariaDB Corporation,2026-11-06T04:40:53Z,Thirunarayanan,closed,MDEV-41336 CHECK TABLE EXTENDED crashes with innodb_force_recovery=3,https://github.com/MariaDB/server/pull/6086
+6085,MariaDB Foundation,2026-11-06T03:33:04Z,grooverdan,open,MDEV-42210 Debian pam_mariadb_mtr.so in the wrong package,https://github.com/MariaDB/server/pull/6085
+6084,MariaDB Corporation,2026-11-05T23:17:33Z,vaintroub,open,MDEV-42087 Memory leak in sql_service when a statement fails after it sent its metadata,https://github.com/MariaDB/server/pull/6084
+6083,External Contribution,2026-11-05T22:29:29Z,akshatnehra,open,"MDEV-41968 CURTIME, UTC_TIME and UTC_TIMESTAMP accept precision 65536…",https://github.com/MariaDB/server/pull/6083
+6082,MariaDB Corporation,2026-11-05T17:53:52Z,vuvova,open,MDEV-40530 Bind the client authentication response to the server cert…,https://github.com/MariaDB/server/pull/6082
+6081,MariaDB Corporation,2026-11-05T17:08:46Z,hemantdangi-gc,closed,"MDEV-41158, MDEV-41865: authenticate mariabackup SST backup-data stream",https://github.com/MariaDB/server/pull/6081
+6080,External Contribution,2026-11-05T11:55:13Z,Shubhamnish1030,open,"MDEV-19629 Implement MySQL 8.0 native functions: format_bytes(), format_pico_time() and ps_thread_id()",https://github.com/MariaDB/server/pull/6080
+6079,MariaDB Corporation,2026-11-05T11:14:10Z,dr-m,closed,MDEV-42009: Set GLOBAL innodb_log_archive=ON is not crash safe,https://github.com/MariaDB/server/pull/6079
+6078,External Contribution,2026-11-04T20:16:37Z,gengtianuiowa,open,MDEV-42032 Alias MySQL's STRING_TO_VECTOR to Vec_FromText (and vice-versa),https://github.com/MariaDB/server/pull/6078
+6077,External Contribution,2026-11-04T18:21:56Z,FarihaIS,open,MDEV-41809 CREATE of partitioned table leaves orphaned files,https://github.com/MariaDB/server/pull/6077
+6076,External Contribution,2026-11-04T14:50:06Z,tarunyadavjakkula,open,MDEV-39198 Reject empty --create-tmp-table-binlog-formats,https://github.com/MariaDB/server/pull/6076
+6075,MariaDB Corporation,2026-11-04T14:10:56Z,dr-m,closed,MDEV-42035: Recovery hangs due corrupted system or undo tablespace,https://github.com/MariaDB/server/pull/6075
+6074,MariaDB Corporation,2026-11-04T13:31:36Z,Thirunarayanan,closed,MDEV-42037 Assertion failure bpage->oldest_modification() when ALTER TABLE … DISCARD TABLESPACE races with the page cleaner,https://github.com/MariaDB/server/pull/6074
+6073,MariaDB Corporation,2026-11-04T09:03:20Z,dr-m,closed,MDEV-42009: Set GLOBAL innodb_log_file_size=ON is not crash safe,https://github.com/MariaDB/server/pull/6073
+6072,MariaDB Corporation,2026-11-04T07:21:55Z,janlindstrom,closed,MDEV-42000 : galera.galera_restart_on_unknown_option fails,https://github.com/MariaDB/server/pull/6072
+6071,MariaDB Corporation,2026-11-03T21:42:24Z,vaintroub,closed,"mysql_client_test: cleanup, speedup and resilience of proxy protocol tests",https://github.com/MariaDB/server/pull/6071
+6070,External Contribution,2026-11-03T14:30:02Z,Youssef-joe,open,MDEV-28824 mariadb-secure-installation inform about test_ databases,https://github.com/MariaDB/server/pull/6070
+6069,MariaDB Corporation,2026-11-03T13:21:23Z,DaveGosselin-MariaDB,open,"MDEV-40779:  Wrong result for DISTINCT with HAVING, ROLLUP",https://github.com/MariaDB/server/pull/6069
+6068,MariaDB Corporation,2026-11-03T12:35:58Z,KhaledR57,open,MDEV-39001 Server crashes in find_type2 / Field_enum::store upon returning ENUM from function,https://github.com/MariaDB/server/pull/6068
+6067,MariaDB Corporation,2026-11-03T11:45:25Z,janlindstrom,closed,MDEV-41996 galera.galera_change_user fails: extra change_user line,https://github.com/MariaDB/server/pull/6067
+6066,MariaDB Corporation,2026-11-03T10:27:08Z,Olernov,open,WIP: MDEV-40439 Evaluate cheap subconditions before expensive ones in WHER…,https://github.com/MariaDB/server/pull/6066
+6065,MariaDB Corporation,2026-11-03T08:57:05Z,janlindstrom,closed,13.2 mdev 41165,https://github.com/MariaDB/server/pull/6065
+6064,MariaDB Corporation,2026-11-03T08:22:26Z,dr-m,closed,MDEV-40935: Crash when os_file_set_size() fails to extend innodb_log_archive=ON on shutdown,https://github.com/MariaDB/server/pull/6064
+6063,MariaDB Corporation,2026-11-03T08:18:32Z,janlindstrom,closed,10.11 mdev 41769,https://github.com/MariaDB/server/pull/6063
+6062,MariaDB Corporation,2026-11-03T07:55:47Z,mariadb-SusilBehera,closed,MDEV-41995 galera.MDEV-40727 result file has latin1 instead of utf8mb4,https://github.com/MariaDB/server/pull/6062
+6061,MariaDB Corporation,2026-11-03T05:04:50Z,janlindstrom,closed,MDEV-31300 Suppress RESET SLAVE's Using_Gtid note across galera tests,https://github.com/MariaDB/server/pull/6061
+6060,External Contribution,2026-11-03T01:01:26Z,Omar-Abdo1,open,MDEV-41868 SET col = IGNORE writes NULL in multi-table UPDATE,https://github.com/MariaDB/server/pull/6060
+6059,MariaDB Corporation,2026-11-02T20:58:31Z,vaintroub,open,MDEV-42002 PROXY header accepted after the first client packet,https://github.com/MariaDB/server/pull/6059
+6058,"External Contribution, Replication",2026-11-02T20:40:04Z,Zeyadzahran,closed,MDEV-40743 slave does not retry connect in some cases even when master_retry_count=0 is set,https://github.com/MariaDB/server/pull/6058
+6057,External Contribution,2026-11-02T18:30:31Z,xnervwang,closed,"MDEV-42005 sys.diagnostics(), sys.ps_trace_thread() and sys.ps_trace_statement_digest() leave session sql_log_bin disabled",https://github.com/MariaDB/server/pull/6057
+6056,External Contribution,2026-11-02T17:56:17Z,xnervwang,open,MDEV-41977 UNIQUE HASH prefix on utf8mb4 TEXT allows rows with equal indexed prefixes,https://github.com/MariaDB/server/pull/6056
+6055,MariaDB Corporation,2026-11-02T14:14:23Z,janlindstrom,closed,MDEV-41737 Galera async replica SQL thread stops instead of retrying,https://github.com/MariaDB/server/pull/6055
+6054,"External Contribution, Replication",2026-11-02T12:54:01Z,Alokesh60,open,MDEV-40999 mariadb-dump --dump-slave --include-master-host-port --gtid missing host and port,https://github.com/MariaDB/server/pull/6054
+6053,MariaDB Corporation,2026-11-02T10:46:06Z,mariadb-PranavTiwari,open,DRAFT | MDEV-37461 Limit tmp file usage by online alter,https://github.com/MariaDB/server/pull/6053
+6052,MariaDB Corporation,2026-11-02T10:41:04Z,janlindstrom,closed,MDEV-34839 Report real cause when async slave apply fails under wsrep,https://github.com/MariaDB/server/pull/6052
+6051,External Contribution,2026-11-02T09:36:33Z,dfengliu,closed,MDEV-33843: Server crash via XPath unary minus recursion,https://github.com/MariaDB/server/pull/6051
+6050,MariaDB Corporation,2026-11-02T05:48:11Z,bsrikanth-mariadb,closed,MDEV-41862: Syntax error with DELETE and IN in FederatedX pushdown,https://github.com/MariaDB/server/pull/6050
+6049,External Contribution,2026-11-01T20:22:01Z,girihimanshu540-prog,open,MDEV-41989 : Fix duplicate key error code on cross-partition update,https://github.com/MariaDB/server/pull/6049
+6048,MariaDB Corporation,2026-11-01T13:03:13Z,ayurchen,closed,"MDEV-35940, MDEV-35964 reenable MTR tests",https://github.com/MariaDB/server/pull/6048
+6047,MariaDB Corporation,2026-11-01T12:58:48Z,ayurchen,closed,"MDEV-35940, MDEV-35964 reenable MTR tests",https://github.com/MariaDB/server/pull/6047
+6046,"External Contribution, Replication",2026-11-01T11:28:16Z,v1haan24,closed,MDEV-41927 MASTER_DEMOTE_TO_SLAVE is rejected as an unquoted column identifier,https://github.com/MariaDB/server/pull/6046
+6045,MariaDB Corporation,2026-10-31T13:58:57Z,drrtuy,closed,Disable DuckDB here to move it into a separate repo https://github.co…,https://github.com/MariaDB/server/pull/6045
 6044,MariaDB Corporation,2026-10-30T17:11:11Z,bsrikanth-mariadb,closed,MDEV-40533 fixup: GCC -Og -Wmaybe-uninitialized,https://github.com/MariaDB/server/pull/6044
-6043,,2026-10-30T16:51:49Z,xnervwang,open,MDEV-41973 Multi-row REPLACE incorrectly reports duplicate primary key after an auto-generated row,https://github.com/MariaDB/server/pull/6043
+6043,External Contribution,2026-10-30T16:51:49Z,xnervwang,open,MDEV-41973 Multi-row REPLACE incorrectly reports duplicate primary key after an auto-generated row,https://github.com/MariaDB/server/pull/6043
 6042,MariaDB Corporation,2026-10-30T11:55:30Z,janlindstrom,open,MDEV-41925 Fix GCF-360's READY-wait timeout and test coverage,https://github.com/MariaDB/server/pull/6042
 6041,MariaDB Corporation,2026-10-30T06:46:14Z,janlindstrom,open,MDEV-41923 Tolerate ER_NO_SUCH_TABLE in GCF-1060's concurrent TRUNCAT…,https://github.com/MariaDB/server/pull/6041
-6040,,2026-10-30T00:46:26Z,xnervwang,open,MDEV-41940 sys.ps_setup_reload_saved() leaves session sql_log_bin disabled after an error,https://github.com/MariaDB/server/pull/6040
-6039,,2026-10-30T00:08:36Z,grooverdan,open,MDEV-41870: segfault on bootstrap (SLES 15.7),https://github.com/MariaDB/server/pull/6039
-6038,,2026-10-29T22:11:28Z,xnervwang,open,"Fix typos in comments inside sql/, part 1: sql_* files",https://github.com/MariaDB/server/pull/6038
-6037,,2026-10-29T19:05:32Z,FooBarrior,open,MDEV-39927 Multi-key read: batch index condition pushdown for non-parametrizeable series of ranges,https://github.com/MariaDB/server/pull/6037
-6036,MariaDB Corporation,2026-10-29T16:24:55Z,bsrikanth-mariadb,open,MDEV-41862: Syntax error with DELETE and IN subquery in FederatedX pushdown,https://github.com/MariaDB/server/pull/6036
-6035,,2026-10-29T15:27:26Z,vaintroub,open,MDEV-38741 Client disconnect fails to abort a lock wait,https://github.com/MariaDB/server/pull/6035
+6040,External Contribution,2026-10-30T00:46:26Z,xnervwang,closed,MDEV-41940 sys.ps_setup_reload_saved() leaves session sql_log_bin disabled after an error,https://github.com/MariaDB/server/pull/6040
+6039,MariaDB Foundation,2026-10-30T00:08:36Z,grooverdan,closed,MDEV-41870: segfault on bootstrap (SLES 15.7),https://github.com/MariaDB/server/pull/6039
+6038,External Contribution,2026-10-29T22:11:28Z,xnervwang,open,"Fix typos in comments inside sql/, part 1: sql_* files",https://github.com/MariaDB/server/pull/6038
+6037,MariaDB Corporation,2026-10-29T19:05:32Z,FooBarrior,open,MDEV-39927 Multi-key read: batch index condition pushdown for non-parametrizeable series of ranges,https://github.com/MariaDB/server/pull/6037
+6036,MariaDB Corporation,2026-10-29T16:24:55Z,bsrikanth-mariadb,closed,MDEV-41862: Syntax error with DELETE and IN subquery in FederatedX pushdown,https://github.com/MariaDB/server/pull/6036
+6035,MariaDB Corporation,2026-10-29T15:27:26Z,vaintroub,open,MDEV-38741 Abort the running statement when its client disconnects,https://github.com/MariaDB/server/pull/6035
 6034,MariaDB Corporation,2026-10-29T13:23:48Z,janlindstrom,open,MDEV-41658 fix Galera node crash when a parallel replica worker is bf…,https://github.com/MariaDB/server/pull/6034
-6033,MariaDB Corporation,2026-10-29T11:40:22Z,iMineLink,open,MDEV-41939 Rollback may leave a delete-marked secondary index record …,https://github.com/MariaDB/server/pull/6033
-6032,,2026-10-29T11:03:10Z,midenok,closed,MDEV-39968 sys_vars.session_track_system_variables_basic fail - Plugi…,https://github.com/MariaDB/server/pull/6032
-6031,,2026-10-29T10:48:36Z,oOKnops,open,MDEV-41588 InnoDB: ALTER TABLE ... DROP INDEX scans all of SYS_INDEXES under dict_sys latch,https://github.com/MariaDB/server/pull/6031
-6030,,2026-10-29T10:19:07Z,GoldenEmperor1177,open,MDEV-40831 DuckDB: run UPDATE/DELETE as statements under binlog_format=ROW,https://github.com/MariaDB/server/pull/6030
+6033,MariaDB Corporation,2026-10-29T11:40:22Z,iMineLink,closed,MDEV-41939 Rollback may leave a delete-marked secondary index record …,https://github.com/MariaDB/server/pull/6033
+6032,MariaDB Corporation,2026-10-29T11:03:10Z,midenok,closed,MDEV-39968 sys_vars.session_track_system_variables_basic fail - Plugi…,https://github.com/MariaDB/server/pull/6032
+6031,External Contribution,2026-10-29T10:48:36Z,oOKnops,open,MDEV-41588 InnoDB: ALTER TABLE ... DROP INDEX scans all of SYS_INDEXES under dict_sys latch,https://github.com/MariaDB/server/pull/6031
+6030,External Contribution,2026-10-29T10:19:07Z,GoldenEmperor1177,open,MDEV-40831 DuckDB: run UPDATE/DELETE as statements under binlog_format=ROW,https://github.com/MariaDB/server/pull/6030
 6029,MariaDB Corporation,2026-10-29T08:49:25Z,janlindstrom,closed,Lower galera version gate to 26.4.28 for MDEV-38920 tests,https://github.com/MariaDB/server/pull/6029
 6028,MariaDB Corporation,2026-10-29T05:38:19Z,mariadb-RexJohnston,open,MDEV-41585 Wrong result with multi-table UPDATE with ORDER BY,https://github.com/MariaDB/server/pull/6028
 6027,External Contribution,2026-10-29T04:40:33Z,SamarthPD-21,open,MDEV-5194 Adding status Log_errors / Log_warnings,https://github.com/MariaDB/server/pull/6027
 6026,MariaDB Foundation,2026-10-29T01:54:04Z,grooverdan,closed,MDEV-41852 Windows fails to build with updated WolfSSL,https://github.com/MariaDB/server/pull/6026
-6025,MariaDB Corporation,2026-10-29T00:53:18Z,mariadb-YuchenPei,open,MDEV-25848 do not let get_mm_parts() match cloned key parts,https://github.com/MariaDB/server/pull/6025
+6025,MariaDB Corporation,2026-10-29T00:53:18Z,mariadb-YuchenPei,open,TODO-6385 MVI and JSON: Optimizer fixes,https://github.com/MariaDB/server/pull/6025
 6024,External Contribution,2026-10-28T21:54:42Z,seulement55,closed,MariaDB-10.4.39,https://github.com/MariaDB/server/pull/6024
 6023,External Contribution,2026-10-28T16:56:38Z,itzanway,open,MDEV-40905: SIGABRT in store_duckdb_field_in_mysql_format on SELECT c1^64 against a DuckDB table,https://github.com/MariaDB/server/pull/6023
-6022,"External Contribution, Replication",2026-10-28T15:01:20Z,Chaitanya-970,open,MDEV-41987 binlog.max_binlog_total_size leaves the purge setting changed after cleanup,https://github.com/MariaDB/server/pull/6022
+6022,"External Contribution, Replication",2026-10-28T15:01:20Z,chaitanya-bhardwaj,closed,MDEV-41987 binlog.max_binlog_total_size leaves the purge setting changed after cleanup,https://github.com/MariaDB/server/pull/6022
 6021,MariaDB Corporation,2026-10-28T09:59:05Z,sanja-byelkin,closed,MDEV-41738 MEMORY BTREE: DELETE by key prefix skips rows,https://github.com/MariaDB/server/pull/6021
 6020,MariaDB Corporation,2026-10-28T08:40:23Z,mariadb-andrzejjarzabek,open,MDEV-38285: SIGSEGV after (injected) page corruption in dict_hdr_get(),https://github.com/MariaDB/server/pull/6020
 6019,MariaDB Corporation,2026-10-28T05:16:22Z,Thirunarayanan,open,MDEV-41856 Forged column length during IMPORT TABLESPACE causes heap overflow on SELECT,https://github.com/MariaDB/server/pull/6019
 6018,MariaDB Corporation,2026-10-28T03:53:57Z,Thirunarayanan,closed,MDEV-41665 InnoDB assertion with result != FTS_INVALID on DELETE IGNORE with FK cascades on tables with FULLTEXT indexes,https://github.com/MariaDB/server/pull/6018
 6017,MariaDB Corporation,2026-10-28T03:12:35Z,mariadb-YuchenPei,closed,MDEV-41805 Fix an infinite loop in iterated partition index scan,https://github.com/MariaDB/server/pull/6017
 6016,MariaDB Corporation,2026-10-28T02:51:18Z,mariadb-RexJohnston,closed,"MDEV-36295 backport followup, wrong version marker in test file",https://github.com/MariaDB/server/pull/6016
-6015,MariaDB Foundation,2026-10-27T22:04:38Z,grooverdan,open,MDEV-41848: Atomic CoR changed ER_TRUNCATE_ILLEGAL_FK code and broke …,https://github.com/MariaDB/server/pull/6015
-6014,MariaDB Corporation,2026-10-27T21:25:28Z,midenok,open,MDEV-41849 Killed query reports ER_NOT_FORM_FILE for a table with vir…,https://github.com/MariaDB/server/pull/6014
+6015,MariaDB Foundation,2026-10-27T22:04:38Z,grooverdan,closed,MDEV-41848: Atomic CoR changed ER_TRUNCATE_ILLEGAL_FK code and broke …,https://github.com/MariaDB/server/pull/6015
+6014,MariaDB Corporation,2026-10-27T21:25:28Z,midenok,closed,MDEV-41849 Killed query reports ER_NOT_FORM_FILE for a table with vir…,https://github.com/MariaDB/server/pull/6014
 6013,MariaDB Corporation,2026-10-27T20:51:54Z,mariadb-RexJohnston,open,MDEV-41251 Wrong result with split materialized query,https://github.com/MariaDB/server/pull/6013
 6012,MariaDB Corporation,2026-10-27T20:51:16Z,mariadb-RexJohnston,open,MDEV-41632 UPPER(key_col) IN (constant subquery) does not use the index,https://github.com/MariaDB/server/pull/6012
 6011,MariaDB Corporation,2026-10-27T19:13:11Z,drrtuy,open,MDEV-4167 HyperLogLog Pluggable Data Type,https://github.com/MariaDB/server/pull/6011
 6010,MariaDB Corporation,2026-10-27T16:48:24Z,vaintroub,closed,Fixup be807b2d047: match GnuTLS only in SSL test skips,https://github.com/MariaDB/server/pull/6010
-6009,External Contribution,2026-10-27T15:35:04Z,Chaitanya-970,open,MDEV-41522 Fix column privilege checks in ON DUPLICATE KEY UPDATE,https://github.com/MariaDB/server/pull/6009
+6009,External Contribution,2026-10-27T15:35:04Z,chaitanya-bhardwaj,open,MDEV-41522 Fix column privilege checks in ON DUPLICATE KEY UPDATE,https://github.com/MariaDB/server/pull/6009
 6008,MariaDB Corporation,2026-10-27T15:01:16Z,DaveGosselin-MariaDB,closed,MDEV-41746:  IN subquery accepted with OFFSET clause,https://github.com/MariaDB/server/pull/6008
-6007,MariaDB Corporation,2026-10-27T14:39:31Z,iMineLink,open,MDEV-41844 Test innodb.buf_pool_resize_pcur_restore is flaky,https://github.com/MariaDB/server/pull/6007
+6007,MariaDB Corporation,2026-10-27T14:39:31Z,iMineLink,closed,MDEV-41844 Test innodb.buf_pool_resize_pcur_restore is flaky,https://github.com/MariaDB/server/pull/6007
 6006,MariaDB Corporation,2026-10-27T14:26:51Z,midenok,closed,Fix SSL test failures with GnuTLS client (11.4),https://github.com/MariaDB/server/pull/6006
 6005,MariaDB Corporation,2026-10-27T14:26:02Z,sjaakola,closed,MDEV-38981 Galera loses wsrep_gtid_domain_id after pc.recovery restart,https://github.com/MariaDB/server/pull/6005
 6004,"External Contribution, Replication",2026-10-27T13:51:01Z,Alokesh60,open,MDEV-41498 CHANGE MASTER should reject null and line-break bytes,https://github.com/MariaDB/server/pull/6004
 6003,MariaDB Corporation,2026-10-27T13:15:36Z,midenok,closed,Fix SSL test failures with GnuTLS client (10.11),https://github.com/MariaDB/server/pull/6003
 6002,MariaDB Corporation,2026-10-27T11:45:46Z,vaintroub,closed,Fix main.grant_repair on Windows ARM64 (trailing Ctrl-Z in user.MAI),https://github.com/MariaDB/server/pull/6002
 6001,External Contribution,2026-10-27T09:46:36Z,futureweb,open,"MDEV-10267 Add ""ngram"" support to MariaDB",https://github.com/MariaDB/server/pull/6001
-6000,MariaDB Corporation,2026-10-27T08:38:31Z,Thirunarayanan,open,MDEV-41840 IMPORT TABLESPACE must validate record offsets and BLOB pointer length,https://github.com/MariaDB/server/pull/6000
+6000,MariaDB Corporation,2026-10-27T08:38:31Z,Thirunarayanan,closed,MDEV-41840 IMPORT TABLESPACE must validate record offsets and BLOB pointer length,https://github.com/MariaDB/server/pull/6000
 5999,MariaDB Foundation,2026-10-27T02:44:41Z,grooverdan,closed,Deb: latest Ubuntu named Tenacious T-Rex,https://github.com/MariaDB/server/pull/5999
-5998,External Contribution,2026-10-26T21:21:11Z,M393,open,MDEV-41836 Wrong result for indexed column = constant with fractional part,https://github.com/MariaDB/server/pull/5998
+5998,External Contribution,2026-10-26T21:21:11Z,M393,closed,MDEV-41836 Wrong result for indexed column = constant with fractional part,https://github.com/MariaDB/server/pull/5998
 5997,External Contribution,2026-10-26T21:10:27Z,narasimanachuthan,open,MDEV-41823 TO_NUMBER() with format element PR rejects positive values,https://github.com/MariaDB/server/pull/5997
 5996,MariaDB Corporation,2026-10-26T18:38:21Z,Thirunarayanan,closed,MDEV-41282 Recursion in InnoDB FTS AST causes stack-overflow (fts_ast_free_node/fts_ast_free_list),https://github.com/MariaDB/server/pull/5996
-5995,External Contribution,2026-10-26T17:32:10Z,futureweb,open,MDEV-41751 A FULLTEXT index added later misses rows when the first one was added to an empty table,https://github.com/MariaDB/server/pull/5995
+5995,External Contribution,2026-10-26T17:32:10Z,futureweb,closed,MDEV-41751 A FULLTEXT index added later misses rows when the first one was added to an empty table,https://github.com/MariaDB/server/pull/5995
 5994,External Contribution,2026-10-26T17:32:07Z,futureweb,open,MDEV-35967 Server crashes when creating a fulltext index with simple_parser plugin,https://github.com/MariaDB/server/pull/5994
 5993,MariaDB Corporation,2026-10-26T16:43:40Z,Olernov,open,MDEV-24684 Quadratic time for MIN/MAX/STD/VARIANCE as window functions,https://github.com/MariaDB/server/pull/5993
 5992,MariaDB Corporation,2026-10-26T14:41:08Z,KhaledR57,closed,MDEV-41470 Server crashes in check_grant / delete_precheck on 2nd execution of SP,https://github.com/MariaDB/server/pull/5992
@@ -59,17 +307,17 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5988,MariaDB Corporation,2026-10-26T09:58:57Z,bsrikanth-mariadb,closed,"MDEV-41749: FederatedX pushdown sends ""<nop>("" in pushed-down SQL",https://github.com/MariaDB/server/pull/5988
 5987,MariaDB Corporation,2026-10-26T08:56:20Z,bsrikanth-mariadb,closed,MDEV-41748: Syntax error with BETWEEN in FederatedX pushdown,https://github.com/MariaDB/server/pull/5987
 5986,MariaDB Corporation,2026-10-26T06:36:23Z,janlindstrom,closed,"MDEV-40727 fix the test's own path match, and harden sync -f fallback",https://github.com/MariaDB/server/pull/5986
-5985,MariaDB Corporation,2026-10-26T06:08:10Z,dr-m,open,MDEV-41813 OPTIMIZE TABLE makes tables grow,https://github.com/MariaDB/server/pull/5985
+5985,MariaDB Corporation,2026-10-26T06:08:10Z,dr-m,closed,MDEV-41813 OPTIMIZE TABLE makes tables grow,https://github.com/MariaDB/server/pull/5985
 5984,MariaDB Corporation,2026-10-26T04:31:20Z,mariadb-YuchenPei,closed,MDEV-40808 Zero the new tmp TABLE_LIST struct in close_cached_connect…,https://github.com/MariaDB/server/pull/5984
-5983,"External Contribution, Replication",2026-10-26T03:18:41Z,Zeyadzahran,open,MDEV-40294 mariadb-binlog --start/stop-datetime incorrectly accepts o…,https://github.com/MariaDB/server/pull/5983
+5983,"External Contribution, Replication",2026-10-26T03:18:41Z,Zeyadzahran,closed,MDEV-40294 mariadb-binlog --start/stop-datetime incorrectly accepts o…,https://github.com/MariaDB/server/pull/5983
 5982,MariaDB Corporation,2026-10-25T23:38:09Z,vaintroub,closed,MDEV-41800 mtr: report details when mysqld --help output cannot be parsed,https://github.com/MariaDB/server/pull/5982
 5981,External Contribution,2026-10-25T00:11:22Z,Omar-Abdo1,open,MDEV-41725 cset_narrowing wrong result for non-general_ci utf8mb4 constant,https://github.com/MariaDB/server/pull/5981
 5980,"External Contribution, Replication",2026-10-24T20:43:17Z,FebArch,open,MDEV-40289: SHOW BINLOG EVENTS FROM/TO gtid_pos for binlog in engine,https://github.com/MariaDB/server/pull/5980
-5979,External Contribution,2026-10-24T16:56:53Z,futureweb,open,MDEV-41757 Phrase search misses rows of a FULLTEXT index built over rows with an empty string in an earlier indexed column,https://github.com/MariaDB/server/pull/5979
+5979,External Contribution,2026-10-24T16:56:53Z,futureweb,closed,MDEV-41757 Phrase search misses rows of a FULLTEXT index built over rows with an empty string in an earlier indexed column,https://github.com/MariaDB/server/pull/5979
 5978,External Contribution,2026-10-24T16:56:48Z,futureweb,open,MDEV-41758 ALTER TABLE ignores a changed fulltext parser of an index,https://github.com/MariaDB/server/pull/5978
 5977,External Contribution,2026-10-24T16:56:43Z,futureweb,open,"MDEV-41752 Aria: RENAME TABLE, ALTER TABLE, REPAIR TABLE and crash recovery fail for a table with a fulltext parser plugin",https://github.com/MariaDB/server/pull/5977
 5976,External Contribution,2026-10-24T16:56:38Z,futureweb,open,"MDEV-41759 MyISAM and Aria: an excluded phrase in boolean mode excludes all rows that contain its words, in any order",https://github.com/MariaDB/server/pull/5976
-5975,External Contribution,2026-10-24T16:56:32Z,futureweb,open,MDEV-37370 fts_phrase_or_proximity_search() is quadratic instead of linear,https://github.com/MariaDB/server/pull/5975
+5975,External Contribution,2026-10-24T16:56:32Z,futureweb,closed,MDEV-37370 fts_phrase_or_proximity_search() is quadratic instead of linear,https://github.com/MariaDB/server/pull/5975
 5974,External Contribution,2026-10-24T16:56:27Z,futureweb,open,MDEV-41754 InnoDB fulltext search reads to the end of the index since MDEV-28730; phrase search is quadratic,https://github.com/MariaDB/server/pull/5974
 5973,External Contribution,2026-10-24T08:37:27Z,GoldenEmperor1177,closed,DuckDB: read VARCHAR values without a per-cell cast (P-Core Change #1),https://github.com/MariaDB/server/pull/5973
 5972,External Contribution,2026-10-24T04:00:29Z,anthonyryan1,open,Fix sst_user_grants for mariabackup,https://github.com/MariaDB/server/pull/5972
@@ -78,15 +326,15 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5969,External Contribution,2026-10-23T16:51:28Z,Omar-Abdo1,open,MDEV-41650: COALESCE with typeless NULL changes hex literal Boolean evaluation,https://github.com/MariaDB/server/pull/5969
 5968,External Contribution,2026-10-23T16:13:47Z,GoldenEmperor1177,closed,MDEV-40839: SET members from the 9th on lost on a pushed-down SELECT,https://github.com/MariaDB/server/pull/5968
 5967,External Contribution,2026-10-23T15:25:29Z,Omar-Abdo1,closed,MDEV-41684: Embedded: prepared TIME parameter reports column length 16 instead of 23,https://github.com/MariaDB/server/pull/5967
-5966,MariaDB Corporation,2026-10-23T12:27:21Z,plampio,open,MDEV-38999: Galera - stale reads in explicit transactions,https://github.com/MariaDB/server/pull/5966
+5966,MariaDB Corporation,2026-10-23T12:27:21Z,plampio,closed,MDEV-38999: Galera - stale reads in explicit transactions,https://github.com/MariaDB/server/pull/5966
 5965,MariaDB Corporation,2026-10-23T12:19:56Z,sanja-byelkin,closed,MDEV-41652 SIGFPE in get_next_time/Event_queue_element::compute_next_…,https://github.com/MariaDB/server/pull/5965
-5964,MariaDB Corporation,2026-10-23T11:43:43Z,spetrunia,open,Cleanups: remove unused JOIN members.,https://github.com/MariaDB/server/pull/5964
+5964,MariaDB Corporation,2026-10-23T11:43:43Z,spetrunia,closed,Cleanups: remove unused JOIN members.,https://github.com/MariaDB/server/pull/5964
 5963,External Contribution,2026-10-23T11:06:34Z,futureweb,open,"MDEV-41747 Aria: DROP TABLE warns ""uses an extension that doesn't exist"" for a table with a fulltext parser plugin",https://github.com/MariaDB/server/pull/5963
 5962,MariaDB Foundation,2026-10-23T10:45:30Z,gkodinov,closed,Fix a UBSAN runtime error on MacOSX.,https://github.com/MariaDB/server/pull/5962
 5961,MariaDB Corporation,2026-10-23T09:55:15Z,sanja-byelkin,closed,MDEV-41566 Allow ROW_NUMBER as unquoted column name,https://github.com/MariaDB/server/pull/5961
 5960,MariaDB Corporation,2026-10-23T09:28:55Z,janlindstrom,closed,MDEV-40348 galera_var_reject_queries fails sporadically,https://github.com/MariaDB/server/pull/5960
 5959,MariaDB Corporation,2026-10-23T06:15:13Z,sanja-byelkin,closed,MDEV-41566 Allow ROW_NUMBER as unquoted column name,https://github.com/MariaDB/server/pull/5959
-5958,MariaDB Corporation,2026-10-23T05:25:56Z,janlindstrom,open,MDEV-40212 galera_duplicate_primary_value stalls on single applier,https://github.com/MariaDB/server/pull/5958
+5958,MariaDB Corporation,2026-10-23T05:25:56Z,janlindstrom,closed,MDEV-40212 galera_duplicate_primary_value stalls on single applier,https://github.com/MariaDB/server/pull/5958
 5957,MariaDB Foundation,2026-10-22T23:17:16Z,MooSayed1,open,MDEV-41555 Incorrect bitwise right-shift results,https://github.com/MariaDB/server/pull/5957
 5956,External Contribution,2026-10-22T15:19:18Z,M393,open,MDEV-41728 Stale PRIMARY KEY values in a SPATIAL INDEX built by ALTER TABLE when the clustered index page is evicted during a log checkpoint,https://github.com/MariaDB/server/pull/5956
 5955,External Contribution,2026-10-22T15:04:58Z,Omar-Abdo1,open,MDEV-41697: ST_Collect returns a MULTIPOINT in some cases,https://github.com/MariaDB/server/pull/5955
@@ -108,7 +356,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5938,MariaDB Corporation,2026-10-21T10:30:10Z,dr-m,closed,MDEV-41669 ALTER TABLE…IMPORT TABLESPACE may break MVCC,https://github.com/MariaDB/server/pull/5938
 5937,MariaDB Corporation,2026-10-21T08:40:13Z,dr-m,closed,MDEV-41661: Leak and corruption on btr_page_reorganize_low(),https://github.com/MariaDB/server/pull/5937
 5936,External Contribution,2026-10-20T18:49:51Z,itzanway,open,MDEV-40818: INSERT into a table with ENGINE=DuckDB crashes the server when binary logging is enabled.,https://github.com/MariaDB/server/pull/5936
-5935,External Contribution,2026-10-20T16:54:18Z,Chaitanya-970,open,MDEV-41606 Support line comments in optimizer hints,https://github.com/MariaDB/server/pull/5935
+5935,External Contribution,2026-10-20T16:54:18Z,chaitanya-bhardwaj,open,MDEV-41606 Support line comments in optimizer hints,https://github.com/MariaDB/server/pull/5935
 5934,External Contribution,2026-10-20T16:40:09Z,Swayam-code,open,MDEV-13718 mysqltest crashes upon --sync_slave_with_master without active connection,https://github.com/MariaDB/server/pull/5934
 5933,External Contribution,2026-10-20T14:52:26Z,Omar-Abdo1,open,MDEV-41639 VEC_DISTANCE_COSINE returns 0 for small-magnitude vectors,https://github.com/MariaDB/server/pull/5933
 5932,MariaDB Corporation,2026-10-20T13:31:25Z,raghunandanbhat,closed,MDEV-40616: MSAN - use-of-uninitialized-value in extract_date_time(),https://github.com/MariaDB/server/pull/5932
@@ -116,13 +364,13 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5930,MariaDB Corporation,2026-10-20T11:17:52Z,midenok,closed,MDEV-40821 Wrong result after PORTION OF with subquery (11.4),https://github.com/MariaDB/server/pull/5930
 5929,External Contribution,2026-10-20T10:47:23Z,greypilgrim-083,open,MDEV-41640 UNION converts NULL returned by AES_ENCRYPT with an invali…,https://github.com/MariaDB/server/pull/5929
 5928,MariaDB Corporation,2026-10-20T10:33:34Z,janlindstrom,open,MDEV-33763 : Buffered error logging for Server error log,https://github.com/MariaDB/server/pull/5928
-5927,MariaDB Corporation,2026-10-20T10:23:53Z,midenok,open,MDEV-20266 rocksdb.mariadb_port_fixes fails in BB about twice a day,https://github.com/MariaDB/server/pull/5927
+5927,MariaDB Corporation,2026-10-20T10:23:53Z,midenok,closed,MDEV-20266 rocksdb.mariadb_port_fixes fails in BB about twice a day,https://github.com/MariaDB/server/pull/5927
 5926,MariaDB Corporation,2026-10-20T10:06:09Z,janlindstrom,closed,10.11 mdev 40727,https://github.com/MariaDB/server/pull/5926
 5925,MariaDB Corporation,2026-10-20T09:06:17Z,midenok,closed,Test fixes,https://github.com/MariaDB/server/pull/5925
 5924,MariaDB Corporation,2026-10-20T07:31:41Z,plampio,open,MDEV-38976 Add MTR test for Galera write loss after crash and partition,https://github.com/MariaDB/server/pull/5924
 5923,External Contribution,2026-10-19T17:38:20Z,MohamedM216,open,MDEV-17324: Add INFORMATION_SCHEMA.ARIA_TABLES_ENCRYPTION,https://github.com/MariaDB/server/pull/5923
 5922,External Contribution,2026-10-19T17:27:29Z,itzanway,open,MDEV-40868: SIGABRT in duckdb::Value::CastAs on UNION of DuckDB and InnoDB table,https://github.com/MariaDB/server/pull/5922
-5921,External Contribution,2026-10-19T12:45:07Z,Swayam-code,open,MDEV-34654 perfschema.relaylog can fail based on the path of the build directory,https://github.com/MariaDB/server/pull/5921
+5921,External Contribution,2026-10-19T12:45:07Z,Swayam-code,closed,MDEV-34654 perfschema.relaylog can fail based on the path of the build directory,https://github.com/MariaDB/server/pull/5921
 5920,"MariaDB Corporation, Codership, Replication",2026-10-19T11:00:22Z,hemantdangi-gc,open,MDEV-41414: WSREP Binlog TC: analysis & design,https://github.com/MariaDB/server/pull/5920
 5919,MariaDB Corporation,2026-10-19T10:40:01Z,midenok,closed,Tests fixes,https://github.com/MariaDB/server/pull/5919
 5918,MariaDB Corporation,2026-10-19T10:37:14Z,iMineLink,closed,MDEV-41398 Stale optimistic btr_pcur_t restore after buffer pool resize,https://github.com/MariaDB/server/pull/5918
@@ -130,13 +378,13 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5916,MariaDB Foundation,2026-10-18T22:59:19Z,grooverdan,closed,MDEV-40845: DuckDB: reject SELECT ... FOR UPDATE / LOCK IN SHARE MODE…,https://github.com/MariaDB/server/pull/5916
 5915,MariaDB Corporation,2026-10-18T21:50:48Z,mariadb-andrzejjarzabek,closed,"MDEV-40239 Assertion `memcmp(field, field_ref_zero, 7)' failed and As…",https://github.com/MariaDB/server/pull/5915
 5914,External Contribution,2026-10-18T17:11:48Z,Swayam-code,open,MDEV-21279 mtr repeat should be able to use parallel instances,https://github.com/MariaDB/server/pull/5914
-5913,External Contribution,2026-10-18T06:38:03Z,smooker,open,  MDEV-41612: GRANT on a routine stores the user name in mysql.procs_priv re-encoded from latin1,https://github.com/MariaDB/server/pull/5913
+5913,External Contribution,2026-10-18T06:38:03Z,smooker,open,MDEV-41612: GRANT on a routine stores the user name in mysql.procs_priv re-encoded from latin1,https://github.com/MariaDB/server/pull/5913
 5912,MariaDB Corporation,2026-10-16T19:03:34Z,Olernov,closed,"MDEV-38819 Wrong result of ""Range checked for each record"" after pushdown from HAVING",https://github.com/MariaDB/server/pull/5912
 5911,MariaDB Corporation,2026-10-16T17:33:41Z,DaveGosselin-MariaDB,closed,MDEV-39173:  Use snprintf in the remaining sprintf calls,https://github.com/MariaDB/server/pull/5911
 5910,External Contribution,2026-10-16T15:21:07Z,jonlil,open,MDEV-20713 Implement key rotation for file_key_management plugin,https://github.com/MariaDB/server/pull/5910
 5909,External Contribution,2026-10-16T15:20:59Z,jonlil,open,MDEV-31094 innodb_encryption_rotate_key_age behaviour is misleading,https://github.com/MariaDB/server/pull/5909
 5908,MariaDB Corporation,2026-10-16T11:44:17Z,dr-m,closed,MDEV-41565 Better innodb_log_recovery_target check,https://github.com/MariaDB/server/pull/5908
-5907,MariaDB Corporation,2026-10-16T08:28:46Z,elenst,open,MDEV-41085 Enable MTR tests on Windows: rpl suite,https://github.com/MariaDB/server/pull/5907
+5907,MariaDB Corporation,2026-10-16T08:28:46Z,elenst,closed,MDEV-41085 Enable MTR tests on Windows: rpl suite,https://github.com/MariaDB/server/pull/5907
 5906,MariaDB Corporation,2026-10-16T00:46:20Z,FooBarrior,closed,MDEV-41238 Bound parameters prevent condition pushdown into a grouped…,https://github.com/MariaDB/server/pull/5906
 5905,MariaDB Corporation,2026-10-15T20:21:38Z,vaintroub,closed,MDEV-41508 Off-by-One Uninitialized Stack Read in Proxy Protocol V2 Port Parsing,https://github.com/MariaDB/server/pull/5905
 5904,External Contribution,2026-10-15T17:34:42Z,itzanway,closed,MDEV-40819 DuckDB TIME conversion crashes the server,https://github.com/MariaDB/server/pull/5904
@@ -186,7 +434,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5859,MariaDB Corporation,2026-10-12T06:31:40Z,dr-m,open,MDEV-39105: Shutdown hang after failed InnoDB startup,https://github.com/MariaDB/server/pull/5859
 5858,MariaDB Corporation,2026-10-12T02:34:37Z,mariadb-TafzeelShams,closed,MDEV-40404 : Assertion '!lock.is_locked_or_waiting()' failed in buf_page_t::init(),https://github.com/MariaDB/server/pull/5858
 5857,MariaDB Corporation,2026-10-11T23:15:33Z,ParadoxV5,open,MDEV-39838 use-of-uninitialized-value in MYSQL_QUERY_LOG::write,https://github.com/MariaDB/server/pull/5857
-5856,MariaDB Corporation,2026-10-11T21:44:04Z,ayurchen,open,MGL-301 Add MTR tests and fix error reporting,https://github.com/MariaDB/server/pull/5856
+5856,MariaDB Corporation,2026-10-11T21:44:04Z,ayurchen,closed,MGL-301 Add MTR tests and fix error reporting,https://github.com/MariaDB/server/pull/5856
 5855,External Contribution,2026-10-11T05:58:07Z,arcivanov,open,"MDEV-41218 Hookup sketch: BEFORE COMMIT, FOR EACH STATEMENT triggers",https://github.com/MariaDB/server/pull/5855
 5854,External Contribution,2026-10-11T04:19:40Z,djschilling,closed,MDEV-41450 Purge coordinator loops forever in purge_sys_t::close_and_reopen() and leaks THD mem_root (22+ GB in < 2 min) for tables with an indexed virtual column,https://github.com/MariaDB/server/pull/5854
 5853,External Contribution,2026-10-11T01:23:45Z,arcivanov,open,"MDEV-41464 INSERTING/UPDATING/DELETING, OLD, NEW in multi-event triggers",https://github.com/MariaDB/server/pull/5853
@@ -198,7 +446,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5847,MariaDB Corporation,2026-10-09T07:34:44Z,mariadb-YuchenPei,closed,MDEV-41351 Allow a covering index scan for a SELECT ... FOR UPDATE un…,https://github.com/MariaDB/server/pull/5847
 5846,"External Contribution, Replication",2026-10-08T21:02:05Z,kalt2212,open,Fix heap buffer overflow in Table_map_log_event via unbounded m_colcnt,https://github.com/MariaDB/server/pull/5846
 5845,External Contribution,2026-10-08T19:34:26Z,petecooper,closed,Fix typos in service file comments,https://github.com/MariaDB/server/pull/5845
-5844,MariaDB Corporation,2026-10-08T18:03:11Z,DaveGosselin-MariaDB,open,MDEV-38643: ST_GeomFromText marks its SELECT with UNCACHEABLE_RAND,https://github.com/MariaDB/server/pull/5844
+5844,MariaDB Corporation,2026-10-08T18:03:11Z,DaveGosselin-MariaDB,closed,MDEV-38643: ST_GeomFromText marks its SELECT with UNCACHEABLE_RAND,https://github.com/MariaDB/server/pull/5844
 5843,MariaDB Corporation,2026-10-08T16:33:55Z,KhaledR57,closed,MDEV-41408 MTR prepared statement protocol skipping statements starting with '(',https://github.com/MariaDB/server/pull/5843
 5842,MariaDB Corporation,2026-10-08T12:26:16Z,janlindstrom,open,MDEV-41428 : Galera can lose pending row events at commit time,https://github.com/MariaDB/server/pull/5842
 5841,MariaDB Corporation,2026-10-08T10:41:08Z,vuvova,open,MDEV-25848  Support for Multi-Valued Indexes,https://github.com/MariaDB/server/pull/5841
@@ -219,7 +467,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5826,"External Contribution, Replication",2026-10-06T18:54:37Z,iff-sal,closed,MDEV-40296: SELECT @@GLOBAL.replicate_do_db ignores default_master_connection,https://github.com/MariaDB/server/pull/5826
 5825,MariaDB Corporation,2026-10-06T16:28:42Z,bsrikanth-mariadb,closed,MDEV-41293: FederatedX: connection state after a net_read_timeout,https://github.com/MariaDB/server/pull/5825
 5824,MariaDB Corporation,2026-10-06T15:24:02Z,vaintroub,closed,MDEV-39150 Some data conversion macros fail to use memcpy(),https://github.com/MariaDB/server/pull/5824
-5823,MariaDB Corporation,2026-10-06T07:42:51Z,dr-m,open,MDEV-41395 fil_space_t::create() may release fil_system.mutex,https://github.com/MariaDB/server/pull/5823
+5823,MariaDB Corporation,2026-10-06T07:42:51Z,dr-m,closed,MDEV-41395 fil_space_t::create() may release fil_system.mutex,https://github.com/MariaDB/server/pull/5823
 5822,MariaDB Corporation,2026-10-06T05:03:07Z,mariadb-YuchenPei,open,"MDEV-41322 Convert KEY_NOT_FOUND to EOF in ""unordered"" partition inde…",https://github.com/MariaDB/server/pull/5822
 5821,MariaDB Corporation,2026-10-06T04:38:27Z,mariadb-YuchenPei,open,MDEV-41366 Check prefix key match in iterated partition index scan,https://github.com/MariaDB/server/pull/5821
 5820,"MariaDB Corporation, Replication",2026-10-06T01:58:03Z,ParadoxV5,open,MDEV-40271: Disallow `\0` and `\n` in replication connection names,https://github.com/MariaDB/server/pull/5820
@@ -266,7 +514,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5779,MariaDB Corporation,2026-09-28T10:25:33Z,janlindstrom,closed,MDEV-40622 : galera.tmp_space_usage fails: Failed to start mysqld.2,https://github.com/MariaDB/server/pull/5779
 5778,MariaDB Corporation,2026-09-28T09:51:28Z,dr-m,closed,MDEV-41318 Incorrect recovery of FILE_CREATE after FILE_RENAME,https://github.com/MariaDB/server/pull/5778
 5777,External Contribution,2026-09-28T06:45:00Z,DerZc,open,MDEV-40748 x NOT IN (<set-operation subquery>) drops rows,https://github.com/MariaDB/server/pull/5777
-5776,External Contribution,2026-09-28T06:42:46Z,DerZc,open,MDEV-40779 Preserve grouped values for HAVING and DISTINCT,https://github.com/MariaDB/server/pull/5776
+5776,External Contribution,2026-09-28T06:42:46Z,DerZc,closed,MDEV-40779 Preserve grouped values for HAVING and DISTINCT,https://github.com/MariaDB/server/pull/5776
 5775,External Contribution,2026-09-28T06:42:25Z,DerZc,open,MDEV-40254 Preserve large ROUND results in internal temporary tables,https://github.com/MariaDB/server/pull/5775
 5774,External Contribution,2026-09-28T06:24:48Z,DerZc,open,MDEV-40245 Match equivalent NULLIF expressions during view analysis,https://github.com/MariaDB/server/pull/5774
 5773,External Contribution,2026-09-28T06:19:00Z,DerZc,open,MDEV-39193 Preserve matches when string range bounds are truncated,https://github.com/MariaDB/server/pull/5773
@@ -289,7 +537,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5756,MariaDB Corporation,2026-09-24T16:06:16Z,forkfun,open,MDEV-27366 SIGSEGV in handler_index_cond_check with rowid_filter,https://github.com/MariaDB/server/pull/5756
 5755,MariaDB Corporation,2026-09-24T12:04:57Z,mariadb-PranavTiwari,open,DRAFT | MDEV-41137 | Add support for CHARACTER SET ANY_CS and CHARACTER SET var%CHARSET,https://github.com/MariaDB/server/pull/5755
 5754,External Contribution,2026-09-24T05:35:25Z,arcivanov,closed,MDEV-41297 A stored empty blob never equals an all-space value,https://github.com/MariaDB/server/pull/5754
-5753,External Contribution,2026-09-23T23:56:47Z,FarihaIS,open,MDEV-41014 START SLAVE zeroes Rpl_semi_sync_slave_send_ack,https://github.com/MariaDB/server/pull/5753
+5753,"need feedback, External Contribution",2026-09-23T23:56:47Z,FarihaIS,closed,MDEV-41014 START SLAVE zeroes Rpl_semi_sync_slave_send_ack,https://github.com/MariaDB/server/pull/5753
 5752,External Contribution,2026-09-23T17:29:52Z,itzanway,closed,MDEV-31342 Fix I_S fast-path follow-up bugs,https://github.com/MariaDB/server/pull/5752
 5751,MariaDB Corporation,2026-09-23T15:14:07Z,KhaledR57,closed,MDEV-37563 Crash on a FOR loop with a row comparison in the upper bound,https://github.com/MariaDB/server/pull/5751
 5750,MariaDB Corporation,2026-09-23T13:33:01Z,raghunandanbhat,closed,MDEV-41193: ASAN heap-buffer-overflow in `ha_connect::CheckCond` after select from Connect table,https://github.com/MariaDB/server/pull/5750
@@ -300,14 +548,14 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5745,MariaDB Foundation,2026-09-23T07:03:10Z,grooverdan,open,MDEV-41051 mariadb-migrate-config-file broke cross-compilation,https://github.com/MariaDB/server/pull/5745
 5744,MariaDB Corporation,2026-09-23T06:55:52Z,sanja-byelkin,closed,MDEV-41144 Assertion `scale <= precision' failed in decimal_bin_size,https://github.com/MariaDB/server/pull/5744
 5743,MariaDB Corporation,2026-09-22T20:13:39Z,midenok,closed,MDEV-41157 CREATE DATABASE COMMENT overflows db.opt comment buffer,https://github.com/MariaDB/server/pull/5743
-5742,MariaDB Foundation,2026-09-22T14:34:11Z,RazvanLiviuVarzaru,open,MDEV-41266 Add missing procps dependency to the server RPM,https://github.com/MariaDB/server/pull/5742
+5742,MariaDB Foundation,2026-09-22T14:34:11Z,RazvanLiviuVarzaru,closed,MDEV-41266 Add missing procps dependency to the server RPM,https://github.com/MariaDB/server/pull/5742
 5741,MariaDB Corporation,2026-09-22T13:46:27Z,rusher,open,[MDEV-41267] Bulk execution loses parameter sets when a stored function called by the statement executes an INSERT,https://github.com/MariaDB/server/pull/5741
 5740,MariaDB Corporation,2026-09-22T12:11:17Z,midenok,open,MDEV-29483 Heap-use-after-free (Binary_string::copy()) with window functions,https://github.com/MariaDB/server/pull/5740
 5739,MariaDB Corporation,2026-09-22T11:48:38Z,spetrunia,closed,Add comment about Create_tmp_table::m_group,https://github.com/MariaDB/server/pull/5739
 5738,MariaDB Corporation,2026-09-22T11:08:31Z,bsrikanth-mariadb,closed,MDEV-40598: Sequences used only in a column DEFAULT missing from optimizer context,https://github.com/MariaDB/server/pull/5738
 5737,MariaDB Corporation,2026-09-22T10:33:45Z,mariadb-TafzeelShams,closed,MDEV-41242 : Fix resource leaks on InnoDB/mariabackup error paths found by Infer,https://github.com/MariaDB/server/pull/5737
 5736,MariaDB Corporation,2026-09-22T10:18:27Z,vaintroub,closed,MDEV-40967 PROXY protocol host check sent in clear text mid-SSL handshake,https://github.com/MariaDB/server/pull/5736
-5735,MariaDB Corporation,2026-09-22T10:02:07Z,vaintroub,open,MDEV-39275 XA COMMIT / XA ROLLBACK / XA RECOVER don't require any privileges,https://github.com/MariaDB/server/pull/5735
+5735,MariaDB Corporation,2026-09-22T10:02:07Z,vaintroub,closed,MDEV-39275 XA COMMIT / XA ROLLBACK / XA RECOVER don't require any privileges,https://github.com/MariaDB/server/pull/5735
 5734,MariaDB Corporation,2026-09-22T09:26:03Z,hemantdangi-gc,open,MDEV-41219: Galera rsync SST joiner accepts unauthenticated writes outside ssl-mode VERIFY*,https://github.com/MariaDB/server/pull/5734
 5733,MariaDB Corporation,2026-09-22T07:31:49Z,sanja-byelkin,open,MDEV-19817 Fix crash in Multiupdate_prelocking_strategy::handle_end,https://github.com/MariaDB/server/pull/5733
 5732,MariaDB Corporation,2026-09-22T05:06:43Z,bsrikanth-mariadb,closed,MDEV-40837: Crash while recording context when character_set_result is NULL,https://github.com/MariaDB/server/pull/5732
@@ -328,7 +576,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5717,External Contribution,2026-09-21T04:48:35Z,DerZc,closed,MDEV-39194 SUM(b'1100') and SUM(DISTINCT b'1100') return different numeric results for the same BIT literal (e.g. 12 vs 9),https://github.com/MariaDB/server/pull/5717
 5716,External Contribution,2026-09-21T04:47:41Z,DerZc,closed,MDEV-40762: Wrong MIN()/MAX() in loose index scan,https://github.com/MariaDB/server/pull/5716
 5715,External Contribution,2026-09-21T04:47:32Z,DerZc,closed,MDEV-39969 Incorrect result of JSON_TABLE with BIT,https://github.com/MariaDB/server/pull/5715
-5714,External Contribution,2026-09-21T04:47:22Z,DerZc,open,MDEV-40972: Apply JSON_TABLE ON ERROR to scalar conversion failures,https://github.com/MariaDB/server/pull/5714
+5714,External Contribution,2026-09-21T04:47:22Z,DerZc,closed,MDEV-40972: Apply JSON_TABLE ON ERROR to scalar conversion failures,https://github.com/MariaDB/server/pull/5714
 5713,External Contribution,2026-09-21T04:40:54Z,DerZc,closed,"MDEV-40673 CONCAT silently returns the wrong string, dropping its first argument's value, when that argument is JSON_TYPE() or GET_FORMAT()",https://github.com/MariaDB/server/pull/5713
 5712,External Contribution,2026-09-21T04:40:44Z,DerZc,open,MDEV-40820 Duplicate DISTINCT rows on partitioned tables with MRR,https://github.com/MariaDB/server/pull/5712
 5711,External Contribution,2026-09-21T04:40:32Z,DerZc,closed,MDEV-41067 wrong result with json_overlaps when one of the arguments has an empty nested array element,https://github.com/MariaDB/server/pull/5711
@@ -395,11 +643,11 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5650,MariaDB Corporation,2026-09-09T05:16:12Z,bsrikanth-mariadb,closed,MDEV-36356 Server crash in Item::save_int_in_field with Window functions,https://github.com/MariaDB/server/pull/5650
 5649,External Contribution,2026-09-08T21:02:16Z,lvoytek,open,Update default sysconfdir to /etc/mariadb,https://github.com/MariaDB/server/pull/5649
 5648,External Contribution,2026-09-08T20:23:30Z,arcivanov,open,MDEV-27562 MSAN use-of-uninitialized-value in cmp_buffer_with_ref,https://github.com/MariaDB/server/pull/5648
-5647,MariaDB Corporation,2026-09-08T15:30:46Z,vaintroub,open,MDEV-40382 Support --ssl-crl on server builds with WolfSSL,https://github.com/MariaDB/server/pull/5647
+5647,MariaDB Corporation,2026-09-08T15:30:46Z,vaintroub,closed,MDEV-40382 Support --ssl-crl on server builds with WolfSSL,https://github.com/MariaDB/server/pull/5647
 5646,External Contribution,2026-09-08T13:38:33Z,lvoytek,closed,Set new debian runtime dir,https://github.com/MariaDB/server/pull/5646
 5645,MariaDB Corporation,2026-09-08T09:25:17Z,Thirunarayanan,closed,MDEV-41022 Wildcard term returns no rows when combined with a phrase in boolean mode search,https://github.com/MariaDB/server/pull/5645
 5644,MariaDB Corporation,2026-09-07T16:49:14Z,Thirunarayanan,closed,MDEV-38942  i_s_dict_fill_sys_tables() aborts when reading INNODB_SYS_TABLES after innodb_force_recovery,https://github.com/MariaDB/server/pull/5644
-5643,MariaDB Corporation,2026-09-07T13:31:36Z,KhaledR57,open,MDEV-37335: crash on re-parsing an sp_instr_set that does not own its LEX,https://github.com/MariaDB/server/pull/5643
+5643,MariaDB Corporation,2026-09-07T13:31:36Z,KhaledR57,closed,MDEV-37335: crash on re-parsing an sp_instr_set that does not own its LEX,https://github.com/MariaDB/server/pull/5643
 5642,MariaDB Corporation,2026-09-07T11:36:13Z,vaintroub,closed,MDEV-41008: Fix X509 issuer/subject comparison for OpenSSL 3,https://github.com/MariaDB/server/pull/5642
 5641,MariaDB Corporation,2026-09-07T06:00:03Z,janlindstrom,closed,MDEV-41017 : Galera test failure galera.galera_toi_alter_auto_increment,https://github.com/MariaDB/server/pull/5641
 5640,MariaDB Foundation,2026-09-07T01:56:47Z,grooverdan,closed,MDEV-40949 Missing space after how-to-produce-a-full-stack-trace-for-…,https://github.com/MariaDB/server/pull/5640
@@ -467,9 +715,9 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5576,MariaDB Corporation,2026-08-20T09:28:20Z,dr-m,closed,MDEV-40791 SET GLOBAL innodb_log_archive=OFF triggers full flush,https://github.com/MariaDB/server/pull/5576
 5575,MariaDB Corporation,2026-08-20T08:39:16Z,mariadb-PranavTiwari,open,MDEV-38633 | Row events in statement based binlog: optimization possible?,https://github.com/MariaDB/server/pull/5575
 5574,External Contribution,2026-08-20T03:40:14Z,arcivanov,closed,MDEV-21879 GROUP_CONCAT(DISTINCT ORDER BY) is wrong when Unique spills,https://github.com/MariaDB/server/pull/5574
-5573,MariaDB Corporation,2026-08-19T10:49:28Z,drrtuy,open,MDEV-40672: Pluggable Aggregate Function,https://github.com/MariaDB/server/pull/5573
+5573,MariaDB Corporation,2026-08-19T10:49:28Z,drrtuy,closed,MDEV-40672: Pluggable Aggregate Function,https://github.com/MariaDB/server/pull/5573
 5572,MariaDB Foundation,2026-08-19T09:14:24Z,grooverdan,closed,MDEV-40832 Export mariadb services as ELF versioned ABI,https://github.com/MariaDB/server/pull/5572
-5571,External Contribution,2026-08-18T21:37:56Z,chanztuying,open,MDEV-40827: prefetch MHNSW neighbours during search,https://github.com/MariaDB/server/pull/5571
+5571,External Contribution,2026-08-18T21:37:56Z,chanztuying,closed,MDEV-40827: prefetch MHNSW neighbours during search,https://github.com/MariaDB/server/pull/5571
 5570,MariaDB Corporation,2026-08-18T14:03:08Z,hemantdangi-gc,open,MDEV-40151: Galera SST: InnoDB/Aria directory & buffer-pool parameters interpolated unsanitized into eval-ed shell commands,https://github.com/MariaDB/server/pull/5570
 5569,MariaDB Corporation,2026-08-18T12:08:31Z,dr-m,closed,MDEV-40080: innodb_log_archive=ON corruption,https://github.com/MariaDB/server/pull/5569
 5568,MariaDB Corporation,2026-08-18T10:50:55Z,KhaledR57,open,MDEV-40498 KEY_OP_CHANGE copies length without checking header_end,https://github.com/MariaDB/server/pull/5568
@@ -541,7 +789,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5500,MariaDB Corporation,2026-08-06T08:18:53Z,mariadb-PranavTiwari,closed,MDEV-25515  Request: User Account Host Names using CIDR notation,https://github.com/MariaDB/server/pull/5500
 5499,MariaDB Corporation,2026-08-06T07:43:18Z,janlindstrom,open,Fixed test failure on galera.mdev-31651 test caser,https://github.com/MariaDB/server/pull/5499
 5498,MariaDB Corporation,2026-08-06T04:55:27Z,mariadb-YuchenPei,closed,MDEV-40650 Fix main.partition_range_interval fails 32bit builders,https://github.com/MariaDB/server/pull/5498
-5497,External Contribution,2026-08-06T03:21:05Z,MooSayed1,open,MDEV-40570 Wrong trigger event flag in ODKU/REPLACE,https://github.com/MariaDB/server/pull/5497
+5497,External Contribution,2026-08-06T03:21:05Z,MooSayed1,closed,MDEV-40570 Wrong trigger event flag in ODKU/REPLACE,https://github.com/MariaDB/server/pull/5497
 5496,External Contribution,2026-08-05T21:32:44Z,LukeYL026,closed,"MDEV-35732 Failed ALTER TABLE causes inconsistency, changes behavior of the next statement",https://github.com/MariaDB/server/pull/5496
 5495,MariaDB Corporation,2026-08-05T20:53:07Z,drrtuy,closed,fix: MDEV-40610 sql injection in DEFAULT value expression fix,https://github.com/MariaDB/server/pull/5495
 5494,MariaDB Corporation,2026-08-05T14:45:42Z,forkfun,closed,MDEV-40584 ST_CROSSES always returns 0 for different-dimension geometries,https://github.com/MariaDB/server/pull/5494
@@ -556,7 +804,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5485,MariaDB Corporation,2026-08-04T11:42:36Z,hemantdangi-gc,open,Fix galera SST-abort tests to allow exit code 0 on some platforms,https://github.com/MariaDB/server/pull/5485
 5484,External Contribution,2026-08-03T12:47:39Z,M393,closed,MDEV-40417 Fix default value for compressed columns,https://github.com/MariaDB/server/pull/5484
 5483,MariaDB Corporation,2026-08-03T09:35:58Z,dr-m,closed,MDEV-40596 clang-23 reports unused global variables,https://github.com/MariaDB/server/pull/5483
-5482,External Contribution,2026-08-03T04:17:09Z,jaeheonshim,open,MDEV-19039 Null hidden fields in summary rows during ROLLUP,https://github.com/MariaDB/server/pull/5482
+5482,"need feedback, External Contribution",2026-08-03T04:17:09Z,jaeheonshim,open,MDEV-19039 Null hidden fields in summary rows during ROLLUP,https://github.com/MariaDB/server/pull/5482
 5481,External Contribution,2026-08-03T01:06:42Z,arcivanov,closed,MDEV-40591 Unexpected ER_NOT_KEYFILE or MSAN error in heap_check_heap,https://github.com/MariaDB/server/pull/5481
 5480,External Contribution,2026-08-01T20:00:37Z,arcivanov,closed,MDEV-40585 Assertion `(data_len == 0) == (data_ptr == ((void *)0))' fails in hp_flush_unaliased_blob_free,https://github.com/MariaDB/server/pull/5480
 5479,MariaDB Foundation,2026-08-01T06:17:29Z,grooverdan,closed,MDEV-40572/MDEV-40165 postfix - JSON handling fixes,https://github.com/MariaDB/server/pull/5479
@@ -665,7 +913,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5376,MariaDB Corporation,2026-07-11T20:09:33Z,drrtuy,closed,RYOW for DuckDB within an explicit txn ,https://github.com/MariaDB/server/pull/5376
 5375,MariaDB Corporation,2026-07-10T13:22:55Z,Thirunarayanan,closed,MDEV-39468 Mariabackup: redo log copier stalls and fails with misleading error message,https://github.com/MariaDB/server/pull/5375
 5374,MariaDB Foundation,2026-07-10T13:20:31Z,gkodinov,closed,Updated README.md to contain a more friendly version.,https://github.com/MariaDB/server/pull/5374
-5373,MariaDB Corporation,2026-07-10T12:28:57Z,vaintroub,open,MDEV-39343 Restoring from a mysqldump from older version makes mysql_upgrade version test fail,https://github.com/MariaDB/server/pull/5373
+5373,MariaDB Corporation,2026-07-10T12:28:57Z,vaintroub,closed,MDEV-39343 Restoring from a mysqldump from older version makes mysql_upgrade version test fail,https://github.com/MariaDB/server/pull/5373
 5372,MariaDB Corporation,2026-07-10T11:02:37Z,mariadb-TafzeelShams,closed,MDEV-39848 : MSAN use-of-uninitialized-value in btr_sea::hash_table::lock_get(),https://github.com/MariaDB/server/pull/5372
 5371,MariaDB Corporation,2026-07-10T08:06:12Z,hemantdangi-gc,closed,MDEV-40280: FreeBSD galera.galera_max_ws_rows test failure,https://github.com/MariaDB/server/pull/5371
 5370,MariaDB Corporation,2026-07-10T07:50:31Z,bsrikanth-mariadb,closed,MDEV-40006: Prepared Statement Crash in varchar_upper_cmp_transformer() for '?',https://github.com/MariaDB/server/pull/5370
@@ -674,7 +922,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5367,MariaDB Corporation,2026-07-09T10:25:58Z,raghunandanbhat,closed,MDEV-40316: Infer: PULSE_RESOURCE_LEAK in connect,https://github.com/MariaDB/server/pull/5367
 5366,MariaDB Foundation,2026-07-09T08:17:09Z,grooverdan,closed,MDEV-40237: Partition info nullptr dereference,https://github.com/MariaDB/server/pull/5366
 5365,MariaDB Foundation,2026-07-09T01:52:11Z,grooverdan,closed,Duck asan ubsan + test fix,https://github.com/MariaDB/server/pull/5365
-5364,MariaDB Foundation,2026-07-09T01:25:19Z,grooverdan,open,MDEV-40310 Connect use-of-uninitialized-value in XFILE::Write,https://github.com/MariaDB/server/pull/5364
+5364,MariaDB Foundation,2026-07-09T01:25:19Z,grooverdan,closed,MDEV-40310 Connect use-of-uninitialized-value in XFILE::Write,https://github.com/MariaDB/server/pull/5364
 5363,MariaDB Foundation,2026-07-08T23:13:15Z,grooverdan,closed,MDEV-40313 mariadb client creates `.mariadb_histor` instead of `.mari…,https://github.com/MariaDB/server/pull/5363
 5362,MariaDB Corporation,2026-07-08T13:56:41Z,iMineLink,closed,MDEV-32286 ANALYZE displays a huge number of InnoDB secondary index pages_accessed,https://github.com/MariaDB/server/pull/5362
 5361,MariaDB Corporation,2026-07-08T04:37:21Z,bsrikanth-mariadb,closed,MDEV-16462: explain format=json produces illegal json text,https://github.com/MariaDB/server/pull/5361
@@ -693,7 +941,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5348,MariaDB Corporation,2026-07-06T22:00:32Z,vaintroub,open,MDEV-40141 PAM authentication fails when started with --default-auth=dialog,https://github.com/MariaDB/server/pull/5348
 5347,MariaDB Corporation,2026-07-06T21:23:00Z,vaintroub,open,MDEV-37493 I_S.ROUTINES stopped matching db name case-insensitively with lower_case_table_names=2,https://github.com/MariaDB/server/pull/5347
 5346,MariaDB Corporation,2026-07-06T19:06:27Z,DaveGosselin-MariaDB,closed,MDEV-28509: Dereferenced null pointer of type 'struct JOIN_TAB' in ad…,https://github.com/MariaDB/server/pull/5346
-5345,"GSoC, External Contribution",2026-07-06T09:58:23Z,itzanway,open,MDEV-31342: Optimize INFORMATION_SCHEMA.TABLES queries to skip temp table writes,https://github.com/MariaDB/server/pull/5345
+5345,"GSoC, External Contribution",2026-07-06T09:58:23Z,itzanway,closed,MDEV-31342: Optimize INFORMATION_SCHEMA.TABLES queries to skip temp table writes,https://github.com/MariaDB/server/pull/5345
 5344,MariaDB Foundation,2026-07-06T08:02:30Z,grooverdan,closed,MDEV-40275: plugins.auth_ed25519 test falky - dropped users with conn…,https://github.com/MariaDB/server/pull/5344
 5343,MariaDB Foundation,2026-07-06T05:47:21Z,grooverdan,closed,MDEV-39763 main.innodb_mrr_cpk fails under view protocol,https://github.com/MariaDB/server/pull/5343
 5342,"GSoC, External Contribution",2026-07-05T13:30:40Z,itzanway,closed,MDEV-31342: Optimize INFORMATION_SCHEMA.TABLES queries to bypass temp table writes,https://github.com/MariaDB/server/pull/5342
@@ -727,7 +975,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5314,"GSoC, External Contribution",2026-07-01T02:43:13Z,jaeheonshim,open,MDEV-22269 GROUPING function,https://github.com/MariaDB/server/pull/5314
 5313,MariaDB Corporation,2026-06-30T19:09:32Z,DaveGosselin-MariaDB,closed,MDEV-40143: st_isvalid() does not clear NULL state between rows,https://github.com/MariaDB/server/pull/5313
 5312,MariaDB Corporation,2026-06-30T17:09:05Z,mariadb-TeemuOllakka,closed,MDEV-40222 Prevent MTR hang when waiting for wsrep_ready,https://github.com/MariaDB/server/pull/5312
-5311,MariaDB Corporation,2026-06-30T15:21:17Z,vaintroub,open,MDEV-37996 CMake: INTERFACE targets for bundled-or-system libraries,https://github.com/MariaDB/server/pull/5311
+5311,MariaDB Corporation,2026-06-30T15:21:17Z,vaintroub,closed,MDEV-37996 CMake: INTERFACE targets for bundled-or-system libraries,https://github.com/MariaDB/server/pull/5311
 5310,MariaDB Corporation,2026-06-30T12:31:02Z,hemantdangi-gc,open,10.11 mdev 38843 new,https://github.com/MariaDB/server/pull/5310
 5309,MariaDB Corporation,2026-06-30T12:30:22Z,hemantdangi-gc,open,MDEV-38843: test for BF applier rollback failure on apply error,https://github.com/MariaDB/server/pull/5309
 5308,MariaDB Corporation,2026-06-30T12:18:43Z,Thirunarayanan,closed,MDEV-40085  TRUNCATE of temporary table with ENCRYPTED=NO crashes under innodb_encrypt_tables=FORCE,https://github.com/MariaDB/server/pull/5308
@@ -792,7 +1040,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5249,MariaDB Corporation,2026-06-17T05:20:00Z,dr-m,closed,MDEV-40070 innodb_log_archive multi-batch recovery crash,https://github.com/MariaDB/server/pull/5249
 5248,MariaDB Corporation,2026-06-15T20:55:23Z,DaveGosselin-MariaDB,closed,MDEV-36059: 2nd PS exec crash w/nested VIEWs,https://github.com/MariaDB/server/pull/5248
 5247,MariaDB Corporation,2026-06-15T20:05:01Z,DaveGosselin-MariaDB,closed,MDEV-38669:  ASAN fail in Item_func_collect::add during ST_COLLECT,https://github.com/MariaDB/server/pull/5247
-5246,"need feedback, External Contribution",2026-06-15T19:06:52Z,y2kwak,open,MDEV-39198 Reject empty string for startup options to mariadbd,https://github.com/MariaDB/server/pull/5246
+5246,"need feedback, External Contribution",2026-06-15T19:06:52Z,y2kwak,closed,MDEV-39198 Reject empty string for startup options to mariadbd,https://github.com/MariaDB/server/pull/5246
 5245,"need feedback, External Contribution",2026-06-15T17:39:14Z,akshatnehra,open,MDEV-39970 Fix JSON_KEYS failing to deduplicate keys with escaped cha…,https://github.com/MariaDB/server/pull/5245
 5244,"need feedback, External Contribution",2026-06-15T17:34:51Z,akshatnehra,open,MDEV-39993 Use CREATE OR REPLACE in sys schema to preserve grants dur…,https://github.com/MariaDB/server/pull/5244
 5243,External Contribution,2026-06-15T17:32:41Z,akshatnehra,closed,MDEV-39981 Fix ST_GEOMFROMGEOJSON returning wrong result with reverse…,https://github.com/MariaDB/server/pull/5243
@@ -871,7 +1119,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5169,MariaDB Corporation,2026-06-03T10:30:32Z,janlindstrom,closed,10.11 mdev 38869,https://github.com/MariaDB/server/pull/5169
 5168,MariaDB Foundation,2026-06-03T01:52:48Z,grooverdan,closed,MDEV-39831  mtr to handle LSAN_OPTIONS better,https://github.com/MariaDB/server/pull/5168
 5167,External Contribution,2026-06-02T21:57:24Z,EricHayter,open,MDEV-10838: Avoiding computation when window frame is always empty,https://github.com/MariaDB/server/pull/5167
-5166,External Contribution,2026-06-02T21:21:45Z,guycipher,open,MDEV-39834: Add TidesDB 9 storage engine,https://github.com/MariaDB/server/pull/5166
+5166,External Contribution,2026-06-02T21:21:45Z,guycipher,closed,MDEV-39834: Add TidesDB 9 storage engine,https://github.com/MariaDB/server/pull/5166
 5165,MariaDB Corporation,2026-06-02T07:40:33Z,Thirunarayanan,closed,MDEV-34998 Assertion `n_fields > n_cols || type & 32' failed in dict_index_t::init_change_cols on ALTER,https://github.com/MariaDB/server/pull/5165
 5164,External Contribution,2026-06-02T07:04:22Z,jmestwa-coder,open,bound datetime/time stmt param reads to the declared length,https://github.com/MariaDB/server/pull/5164
 5163,MariaDB Corporation,2026-06-02T05:42:19Z,ottok,closed,Fix Lintian flagged spelling in MariaDB Server repository,https://github.com/MariaDB/server/pull/5163
@@ -886,7 +1134,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5154,External Contribution,2026-06-01T09:36:32Z,jmestwa-coder,closed,MDEV-40200: bound shift width in dyncol integer readers,https://github.com/MariaDB/server/pull/5154
 5153,MariaDB Foundation,2026-06-01T08:45:44Z,gkodinov,closed,MDEV-39806: Add a per-push/per-pull-request checker for Markdown API docs,https://github.com/MariaDB/server/pull/5153
 5152,MariaDB Corporation,2026-06-01T04:32:22Z,mariadb-YuchenPei,closed,MDEV-15621 Auto add RANGE COLUMNS partitions by interval,https://github.com/MariaDB/server/pull/5152
-5151,"GSoC, External Contribution",2026-05-31T16:18:32Z,jaeheonshim,open,MDEV-10426 ANY_VALUE function,https://github.com/MariaDB/server/pull/5151
+5151,"GSoC, External Contribution",2026-05-31T16:18:32Z,jaeheonshim,closed,MDEV-10426 ANY_VALUE function,https://github.com/MariaDB/server/pull/5151
 5150,"GSoC, External Contribution",2026-05-31T04:08:20Z,shabbann,open,MDEV-37009  bulk insert into vector index,https://github.com/MariaDB/server/pull/5150
 5149,"MariaDB Corporation, Rework",2026-05-31T03:42:47Z,ParadoxV5,closed,MDEV-24646/MDEV-39711: Fix System-Versioned UPDATE with VIRTUAL columns,https://github.com/MariaDB/server/pull/5149
 5148,"MariaDB Corporation, Replication, Rework",2026-05-29T18:37:35Z,ParadoxV5,closed,MDEV-39788 CHANGE MASTER savefiles read and write one line to many,https://github.com/MariaDB/server/pull/5148
@@ -897,7 +1145,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5143,MariaDB Corporation,2026-05-29T03:21:07Z,mariadb-YuchenPei,closed,MDEV-39789 Fix compiling without perfschema,https://github.com/MariaDB/server/pull/5143
 5142,MariaDB Corporation,2026-05-28T12:01:20Z,janlindstrom,closed,MDEV-39783 : Galera test failure on MDEV-35018,https://github.com/MariaDB/server/pull/5142
 5141,MariaDB Corporation,2026-05-28T10:04:17Z,hemantdangi-gc,closed,MDEV-38843: BF applier failed on a node causing complete Cluster lockup,https://github.com/MariaDB/server/pull/5141
-5140,MariaDB Corporation,2026-05-28T09:52:21Z,Thirunarayanan,open,MDEV-39061  mariadb-backup compatible wrappers for BACKUP SERVER,https://github.com/MariaDB/server/pull/5140
+5140,MariaDB Corporation,2026-05-28T09:52:21Z,Thirunarayanan,closed,MDEV-39061  mariadb-backup compatible wrappers for BACKUP SERVER,https://github.com/MariaDB/server/pull/5140
 5139,MariaDB Corporation,2026-05-28T09:39:24Z,mariadb-PranavTiwari,closed,MDEV-26820 Added vcol info in temp field.,https://github.com/MariaDB/server/pull/5139
 5138,MariaDB Foundation,2026-05-28T04:45:15Z,grooverdan,closed,MDEV-39449: Memory corruption (GIS) - test fix,https://github.com/MariaDB/server/pull/5138
 5137,MariaDB Foundation,2026-05-28T03:12:33Z,grooverdan,closed,MDEV-39777: Fixed flaky plugins.unix_socket test,https://github.com/MariaDB/server/pull/5137
@@ -956,12 +1204,12 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5084,"External Contribution, Replication",2026-05-15T19:18:25Z,FarihaIS,closed,MDEV-39459 Fix bad sync pattern for chain replication MTR tests,https://github.com/MariaDB/server/pull/5084
 5083,"External Contribution, Replication",2026-05-15T18:32:43Z,FarihaIS,closed,MDEV-39459 Fix bad sync pattern for chain replication MTR tests,https://github.com/MariaDB/server/pull/5083
 5082,"External Contribution, Replication",2026-05-15T18:18:19Z,FarihaIS,closed,MDEV-39459 Fix bad sync pattern for chain replication MTR tests,https://github.com/MariaDB/server/pull/5082
-5081,"need feedback, External Contribution",2026-05-15T15:35:44Z,kjarir,open,MDEV-35715: UBSAN: runtime error: 1e+19 is outside the range of representable values of type 'long long' in Field_bit::store on INSERT,https://github.com/MariaDB/server/pull/5081
+5081,External Contribution,2026-05-15T15:35:44Z,kjarir,open,MDEV-35715: UBSAN: runtime error: 1e+19 is outside the range of representable values of type 'long long' in Field_bit::store on INSERT,https://github.com/MariaDB/server/pull/5081
 5080,MariaDB Foundation,2026-05-15T07:28:42Z,grooverdan,closed,MDEV-30518: JSON functions cannot be killed on big-endian (fix),https://github.com/MariaDB/server/pull/5080
 5079,MariaDB Corporation,2026-05-15T06:33:15Z,mariadb-PranavTiwari,open,"MDEV-35920: Fix assertion failure ""decimals == 0"" in Item_func_mod::fix_length_and_dec_int",https://github.com/MariaDB/server/pull/5079
 5078,MariaDB Corporation,2026-05-14T14:56:47Z,iMineLink,closed,MDEV-39600 Reduce contention in buf_flush_ahead(),https://github.com/MariaDB/server/pull/5078
 5077,MariaDB Corporation,2026-05-14T09:00:28Z,bsrikanth-mariadb,closed,MDEV-39405: store the necessary plugin-engines optimizer costs,https://github.com/MariaDB/server/pull/5077
-5076,"need feedback, External Contribution",2026-05-14T00:29:36Z,keeper,open,MDEV-39608: Derive command_lengths from command_array at compile time,https://github.com/MariaDB/server/pull/5076
+5076,External Contribution,2026-05-14T00:29:36Z,keeper,open,MDEV-39608: Derive command_lengths from command_array at compile time,https://github.com/MariaDB/server/pull/5076
 5075,External Contribution,2026-05-13T23:11:48Z,longjinvan,closed,MDEV-39548 Cleanup MDL_request boilerplate with ACQUIRE_LOCK macro,https://github.com/MariaDB/server/pull/5075
 5074,"External Contribution, Replication",2026-05-13T23:08:33Z,FarihaIS,closed,MDEV-39459 Fix bad sync pattern for chain replication MTR tests,https://github.com/MariaDB/server/pull/5074
 5073,"MariaDB Corporation, Replication",2026-05-13T22:27:05Z,ParadoxV5,open,MDEV-37316,https://github.com/MariaDB/server/pull/5073
@@ -983,7 +1231,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5057,External Contribution,2026-05-08T07:52:17Z,amrSherif12,closed,MDEV-6733: Implement ALTER PROCEDURE DEFINER syntax and logic,https://github.com/MariaDB/server/pull/5057
 5056,MariaDB Foundation,2026-05-08T07:32:07Z,grooverdan,closed,MDEV-39513 connect table_type=INI memory leak,https://github.com/MariaDB/server/pull/5056
 5055,MariaDB Corporation,2026-05-07T20:58:38Z,DaveGosselin-MariaDB,open,MDEV-37020: Derived table merge optimization does not work for delete…,https://github.com/MariaDB/server/pull/5055
-5054,"need feedback, External Contribution",2026-05-07T20:46:40Z,keeper,open,MDEV-38632 ALTER EVENT doesn't re-run one-time AT event after first execution,https://github.com/MariaDB/server/pull/5054
+5054,External Contribution,2026-05-07T20:46:40Z,keeper,open,MDEV-38632 ALTER EVENT doesn't re-run one-time AT event after first execution,https://github.com/MariaDB/server/pull/5054
 5053,External Contribution,2026-05-07T19:14:21Z,vidyadharchelluru,closed,MDEV-39528 SET SESSION AUTHORIZATION should use exact user@host matching instead of wildcard resolution,https://github.com/MariaDB/server/pull/5053
 5052,MariaDB Corporation,2026-05-07T17:32:00Z,DaveGosselin-MariaDB,open,MDEV-39323: Wrong result with NOT BETWEEN and mismatched types,https://github.com/MariaDB/server/pull/5052
 5051,MariaDB Corporation,2026-05-07T16:20:30Z,sanja-byelkin,closed,MDEV-39213: json range syntax crash,https://github.com/MariaDB/server/pull/5051
@@ -1002,7 +1250,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 5038,MariaDB Foundation,2026-05-04T04:19:51Z,grooverdan,closed,MDEV-28374 UBSAN signed integer overflow PROCEDURE ANALYSE,https://github.com/MariaDB/server/pull/5038
 5037,MariaDB Foundation,2026-05-04T01:59:03Z,grooverdan,closed,MDEV-35738 mariadb build -fsanitize=pointer-compare,https://github.com/MariaDB/server/pull/5037
 5036,MariaDB Foundation,2026-05-03T23:31:49Z,grooverdan,closed,MDEV-39212 JSON_MERGE_PATCH depth crash (test fix),https://github.com/MariaDB/server/pull/5036
-5035,External Contribution,2026-05-03T16:21:49Z,MohamedM216,open,MDEV-39520: Add MySQL 8.0 extended syntax for `REGEXP_INSTR`,https://github.com/MariaDB/server/pull/5035
+5035,External Contribution,2026-05-03T16:21:49Z,MohamedM216,open,MDEV-39520: `REGEXP_INSTR()`: add the optional MySQL 8.0 arguments ,https://github.com/MariaDB/server/pull/5035
 5034,MariaDB Corporation,2026-05-03T09:44:37Z,dmitryshulga,open,MDEV-30645: CREATE TRIGGER FOR { STARTUP | SHUTDOWN },https://github.com/MariaDB/server/pull/5034
 5033,MariaDB Foundation,2026-05-03T08:32:43Z,grooverdan,closed,MDEV-26814: UBSAN: offset to nullptr in JSON_ARRAY_INSERT,https://github.com/MariaDB/server/pull/5033
 5032,MariaDB Foundation,2026-05-03T06:58:03Z,grooverdan,closed,MDEV-35595 UBSAN: runtime error: load of value 3 for wkbByteOrder,https://github.com/MariaDB/server/pull/5032
@@ -1058,7 +1306,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 4981,MariaDB Corporation,2026-04-23T05:09:10Z,bsrikanth-mariadb,closed,MDEV-39414: cleanup optimizer context tests and docs,https://github.com/MariaDB/server/pull/4981
 4980,MariaDB Corporation,2026-04-23T03:48:13Z,raghunandanbhat,closed,MDEV-36763: Assertion failed in `Type_handler_json_common::json_type_handler_from_generic`,https://github.com/MariaDB/server/pull/4980
 4979,MariaDB Foundation,2026-04-22T23:03:18Z,grooverdan,closed,MDEV-38855/MDEV-38213 RocksDB compiler cleanup,https://github.com/MariaDB/server/pull/4979
-4978,"External Contribution, Replication",2026-04-22T22:01:23Z,bodyhedia44,open,MDEV-38486: Semi-sync must not await ACK for @@skip_replication events,https://github.com/MariaDB/server/pull/4978
+4978,"External Contribution, Replication",2026-04-22T22:01:23Z,bodyhedia44,closed,MDEV-38486: Semi-sync must not await ACK for @@skip_replication events,https://github.com/MariaDB/server/pull/4978
 4977,"need feedback, External Contribution",2026-04-22T20:50:58Z,longjinvan,open,MDEV-39176 Allow parenthesized SELECT INTO in stored procedures,https://github.com/MariaDB/server/pull/4977
 4976,External Contribution,2026-04-22T17:22:34Z,itzanway,closed,MDEV-39418: Merge 11.4 into 11.8 - null-merge MDEV-39240,https://github.com/MariaDB/server/pull/4976
 4975,MariaDB Corporation,2026-04-22T17:08:59Z,iMineLink,open,MDEV-39325 Excessive purge-related failed index page merge attempts,https://github.com/MariaDB/server/pull/4975
@@ -1376,7 +1624,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 4663,External Contribution,2026-02-17T15:30:51Z,ChandanaRamakrishna,closed,MDEV-38855 Remove obsolete compiler version checks from storage/rocksdb/CMakeLists.txt,https://github.com/MariaDB/server/pull/4663
 4662,MariaDB Corporation,2026-02-17T13:05:09Z,dr-m,closed,MDEV-38850 Dormant corruption in log_t::clear_mmap(),https://github.com/MariaDB/server/pull/4662
 4661,External Contribution,2026-02-17T06:39:42Z,luckyxhq,closed,MDEV-38844: Improve CONTRIBUTING.md formatting and consistency,https://github.com/MariaDB/server/pull/4661
-4660,External Contribution,2026-02-17T00:29:07Z,shabbann,open,MDEV-27837: Disallow SET @@session.server_id within transaction,https://github.com/MariaDB/server/pull/4660
+4660,"External Contribution, Replication",2026-02-17T00:29:07Z,shabbann,closed,MDEV-27837: Disallow SET @@session.server_id within transaction,https://github.com/MariaDB/server/pull/4660
 4659,MariaDB Corporation,2026-02-16T07:24:03Z,Thirunarayanan,closed,MDEV-38842 Server fails to drop .ibd file when vector table creation fails,https://github.com/MariaDB/server/pull/4659
 4658,External Contribution,2026-02-16T00:36:31Z,nadaelsayed11,closed,MDEV-38624: prevent parallel slave from skipping ER_CONNECTION_KILLED error,https://github.com/MariaDB/server/pull/4658
 4657,External Contribution,2026-02-16T00:18:06Z,nadaelsayed11,closed,Fix/MDEV-38624: prevent parallel slave from skipping ER_CONNECTION_KILLED error,https://github.com/MariaDB/server/pull/4657
@@ -1425,7 +1673,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 4614,MariaDB Corporation,2026-02-04T09:42:47Z,dr-m,closed,MDEV-38748: Merge recv_recovery_read_checkpoint() to srv_start(),https://github.com/MariaDB/server/pull/4614
 4613,External Contribution,2026-02-04T09:03:26Z,abhishek593,closed,MDEV-38718 Fix: Allow GROUP BY FALSE and deprecate SQL:92 syntax,https://github.com/MariaDB/server/pull/4613
 4612,MariaDB Corporation,2026-02-03T14:31:46Z,sjaakola,closed,MDEV-21935 Mariabackup file limits set incorrectly,https://github.com/MariaDB/server/pull/4612
-4611,MariaDB Corporation,2026-02-03T06:53:02Z,dr-m,open,MDEV-34431: Excessive blocking by mtr_t::index_lock_upgrade(),https://github.com/MariaDB/server/pull/4611
+4611,MariaDB Corporation,2026-02-03T06:53:02Z,dr-m,closed,MDEV-34431: Excessive blocking by mtr_t::index_lock_upgrade(),https://github.com/MariaDB/server/pull/4611
 4610,"need feedback, External Contribution",2026-02-02T21:48:17Z,jendis,open,MDEV-38735 Support --hex-blob option for mysqldump --tab/--dir and mariadb-import to preserve binary data,https://github.com/MariaDB/server/pull/4610
 4609,"MariaDB Corporation, Replication",2026-02-02T19:58:54Z,bnestere,closed,MDEV-38716: Server crashes in TABLE::evaluate_update_default_function,https://github.com/MariaDB/server/pull/4609
 4608,MariaDB Corporation,2026-02-02T14:56:34Z,Olernov,closed,WIP: MDEV-38728 Improve join size estimation for ref access,https://github.com/MariaDB/server/pull/4608
@@ -1967,7 +2215,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 4072,External Contribution,2025-05-28T08:07:43Z,grooverdan,closed,MDEV-34425 mroonga files are not copied by mariabackup,https://github.com/MariaDB/server/pull/4072
 4071,MariaDB Corporation,2025-05-26T17:37:15Z,vaintroub,closed, MDEV-36885 Build and test Windows ARM64 on CI ,https://github.com/MariaDB/server/pull/4071
 4070,MariaDB Corporation,2025-05-26T17:31:31Z,vaintroub,closed,MDEV-36885  Build and test Windows ARM64 on CI,https://github.com/MariaDB/server/pull/4070
-4069,MariaDB Corporation,2025-05-26T14:53:14Z,Thirunarayanan,open,MDEV-36787  ROLLBACK TO SAVEPOINT fails with assert invalid state,https://github.com/MariaDB/server/pull/4069
+4069,MariaDB Corporation,2025-05-26T14:53:14Z,Thirunarayanan,closed,MDEV-36787  ROLLBACK TO SAVEPOINT fails with assert invalid state,https://github.com/MariaDB/server/pull/4069
 4068,MariaDB Corporation,2025-05-26T10:12:44Z,dr-m,closed,MDEV-36882: Inconsistent DBUG_ASSERT trips GCC -Og,https://github.com/MariaDB/server/pull/4068
 4067,MariaDB Corporation,2025-05-26T07:55:12Z,raghunandanbhat,closed,MDEV-24588: Assertion `item->name.str && item->name.str[0]` failed in `TABLE_LIST::create_field_translation`,https://github.com/MariaDB/server/pull/4067
 4066,MariaDB Corporation,2025-05-26T06:42:14Z,Thirunarayanan,closed,MDEV-36771 Assertion 'bulk_insert == TRX_NO_BULK' failed in trx_t::assert_freed,https://github.com/MariaDB/server/pull/4066
@@ -2066,7 +2314,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 3973,MariaDB Corporation,2025-04-14T14:36:29Z,bsrikanth-mariadb,closed,Just src code change. Will change test files later,https://github.com/MariaDB/server/pull/3973
 3972,MariaDB Corporation,2025-04-14T07:37:07Z,dr-m,closed,MDEV-36587 InnoDB uses too much memory,https://github.com/MariaDB/server/pull/3972
 3971,MariaDB Corporation,2025-04-14T06:16:20Z,Thirunarayanan,closed,MDEV-36504  Memory leak after CREATE TABLE..SELECT,https://github.com/MariaDB/server/pull/3971
-3970,MariaDB Corporation,2025-04-12T22:09:54Z,vaintroub,open,Test pull request,https://github.com/MariaDB/server/pull/3970
+3970,MariaDB Corporation,2025-04-12T22:09:54Z,vaintroub,closed,Test pull request,https://github.com/MariaDB/server/pull/3970
 3969,External Contribution,2025-04-12T19:54:20Z,nabijaczleweli,closed,Build with -flto by default to reduce binary sizes,https://github.com/MariaDB/server/pull/3969
 3968,"MariaDB Corporation, Replication",2025-04-12T02:11:57Z,ParadoxV5,open,MDEV-23077: --flashback + --table produces buggy results,https://github.com/MariaDB/server/pull/3968
 3967,"MariaDB Corporation, Replication",2025-04-11T21:34:39Z,bnestere,closed,MDEV-36290: ALTER TABLE with multi-master can cause data loss,https://github.com/MariaDB/server/pull/3967
@@ -2407,7 +2655,6 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 3632,,2024-11-13T17:34:28Z,Thirunarayanan,closed,MDEV-35398  Improve shrinking of system tablespace,https://github.com/MariaDB/server/pull/3632
 3631,MariaDB Corporation,2024-11-13T12:58:45Z,svoj,closed,"MDEV-35069 - IMPORT TABLESPACE does not work for tables with vector, although allowed",https://github.com/MariaDB/server/pull/3631
 3630,Codership,2024-11-13T11:04:04Z,janlindstrom,closed,MDEV-34738 : Upgrade 10.11>11.4 fails when wsrep_provider_options soc…,https://github.com/MariaDB/server/pull/3630
-3629,External Contribution,2024-11-13T02:56:32Z,i18nsite,closed,MDEV-36010 - fix myrocks_hotbackup for python3,https://github.com/MariaDB/server/pull/3629
 3628,MariaDB Corporation,2024-11-12T14:04:00Z,Thirunarayanan,closed,MDEV-34719 Disable purge for LOAD DATA INFILE into empty table,https://github.com/MariaDB/server/pull/3628
 3627,,2024-11-12T11:51:29Z,dr-m,closed,MDEV-35190 HASH_SEARCH duplicates effort before HASH_INSERT or HASH_DELETE,https://github.com/MariaDB/server/pull/3627
 3626,MariaDB Foundation,2024-11-12T03:13:59Z,grooverdan,closed,MDEV-34915 track session variables - test adjust,https://github.com/MariaDB/server/pull/3626
@@ -3420,7 +3667,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 2617,,2023-04-27T10:50:05Z,Yasuhiro-gh,closed,MDEV-23865 Create malloc function attribute,https://github.com/MariaDB/server/pull/2617
 2616,MariaDB Foundation,2023-04-27T07:13:37Z,grooverdan,closed,deb: sid - debian autobake,https://github.com/MariaDB/server/pull/2616
 2615,,2023-04-26T23:00:30Z,robinnewhouse,closed,Implement mysql_upgrade upgrade testing in CI,https://github.com/MariaDB/server/pull/2615
-2614,,2023-04-26T21:24:21Z,arun-esh,closed,Install mariadb on windows,https://github.com/MariaDB/server/pull/2614
+2614,,2023-04-26T21:24:21Z,aruneshey,closed,Install mariadb on windows,https://github.com/MariaDB/server/pull/2614
 2613,,2023-04-25T09:05:40Z,janlindstrom,closed,MDEV-21479 : Galera 4 unable to query cluster state if not primary co…,https://github.com/MariaDB/server/pull/2613
 2612,,2023-04-24T06:36:31Z,illuusio,closed,MDEV-30837: Remove awk from Debian scripts backport to 10.6,https://github.com/MariaDB/server/pull/2612
 2611,MariaDB Foundation,2023-04-20T00:23:37Z,grooverdan,closed,MDEV-30186 unintialized value where there are no test cases,https://github.com/MariaDB/server/pull/2611
@@ -3461,7 +3708,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 2576,,2023-03-27T15:23:16Z,shivamchoudhary19,closed,Fixed some typos in optimizer_costs.txt,https://github.com/MariaDB/server/pull/2576
 2575,Codership,2023-03-27T08:40:30Z,janlindstrom,closed,MDEV-28641 : Query cache entries not invalidated on slave of a Galera…,https://github.com/MariaDB/server/pull/2575
 2574,,2023-03-27T08:37:35Z,janlindstrom,closed,Mdev 28641,https://github.com/MariaDB/server/pull/2574
-2573,need feedback,2023-03-26T16:10:04Z,arun-esh,closed,Replace sprintf function to snprintf,https://github.com/MariaDB/server/pull/2573
+2573,need feedback,2023-03-26T16:10:04Z,aruneshey,closed,Replace sprintf function to snprintf,https://github.com/MariaDB/server/pull/2573
 2572,External Contribution,2023-03-26T15:20:08Z,is-this-echo,closed,[WIP] MDEV-13046 : Implement BADFILE syntax with LOAD DATA INFILE,https://github.com/MariaDB/server/pull/2572
 2571,,2023-03-25T21:27:48Z,umer200,closed,Updated Readme.md (Briefed about Concepts Related to Buffer Pool),https://github.com/MariaDB/server/pull/2571
 2570,,2023-03-24T13:11:56Z,kevincheng2,closed,MDEV-17398 Implement ST_GeoHash() functions available,https://github.com/MariaDB/server/pull/2570
@@ -3472,7 +3719,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 2565,MariaDB Foundation,2023-03-23T21:55:07Z,grooverdan,closed,sql_class: sprintf -> snprintf,https://github.com/MariaDB/server/pull/2565
 2564,Codership,2023-03-23T09:59:16Z,sjaakola,closed,MDEV-30892 test galera.galera_log_bin is not deterministic,https://github.com/MariaDB/server/pull/2564
 2563,,2023-03-23T09:58:39Z,Weijun-H,closed,MDEV-29630: Remove unneeded code in join_read_always_key(),https://github.com/MariaDB/server/pull/2563
-2562,,2023-03-22T11:46:40Z,arun-esh,closed,17 consolidate dependencies,https://github.com/MariaDB/server/pull/2562
+2562,,2023-03-22T11:46:40Z,aruneshey,closed,17 consolidate dependencies,https://github.com/MariaDB/server/pull/2562
 2561,Codership,2023-03-21T12:53:47Z,sciascid,closed,MDEV-30862 Assertion `mode_ == m_high_priority' failed,https://github.com/MariaDB/server/pull/2561
 2560,,2023-03-20T21:58:43Z,robinnewhouse,closed, All-green GitLab CI in 10.4 branch ,https://github.com/MariaDB/server/pull/2560
 2559,,2023-03-20T21:22:57Z,robinnewhouse,closed,Add SAST scanning to Gitlab CI,https://github.com/MariaDB/server/pull/2559
