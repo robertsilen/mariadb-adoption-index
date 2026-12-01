@@ -1,7 +1,11 @@
 PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
+6300,,2026-12-01T20:21:20Z,andrelkin,open,Review: 10.11 mdev 37990 review pr 5121,https://github.com/MariaDB/server/pull/6300
+6299,MariaDB Corporation,2026-12-01T17:16:50Z,KhaledR57,open,MDEV-42486 Prepared statement returns incorrect result after subquery data changes,https://github.com/MariaDB/server/pull/6299
+6298,,2026-12-01T15:38:53Z,Youssef-joe,open,MDEV-42679 ALTER TABLE CONVERT TABLE crashes the server when the source is a temporary table,https://github.com/MariaDB/server/pull/6298
+6297,MariaDB Corporation,2026-12-01T15:09:48Z,Thirunarayanan,open,MDEV-42713 InnoDB: Cannot replay rename because the target file exists,https://github.com/MariaDB/server/pull/6297
 6296,,2026-12-01T11:59:24Z,SamarthPD-21,open,MDEV-41000 LOAD_DATA fails to warn/errror if insufficient permissions on file,https://github.com/MariaDB/server/pull/6296
 6295,,2026-12-01T10:56:43Z,mariadb-TeemuOllakka,open,MDEV-42510 Galera: mariabackup and SST copy corrupt Aria tables,https://github.com/MariaDB/server/pull/6295
-6294,,2026-12-01T10:12:40Z,vaintroub,open,MDEV-23818 follow-up: main.client fails on Windows with vardir on another drive,https://github.com/MariaDB/server/pull/6294
+6294,,2026-12-01T10:12:40Z,vaintroub,closed,MDEV-23818 follow-up: main.client fails on Windows with vardir on another drive,https://github.com/MariaDB/server/pull/6294
 6293,,2026-12-01T09:58:39Z,vaintroub,open,MDEV-42549 Windows: apply autosized thread_pool_max/min_threads,https://github.com/MariaDB/server/pull/6293
 6292,MariaDB Corporation,2026-12-01T08:52:58Z,janlindstrom,open,MDEV-42442 : Cherry-pick test fixes from ES,https://github.com/MariaDB/server/pull/6292
 6291,External Contribution,2026-12-01T08:17:04Z,mehul-raj5,open,MDEV-40861 Table-rebuilding DDL on a not-up-to-date temp table resets the binlog state,https://github.com/MariaDB/server/pull/6291
@@ -21,7 +25,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 6277,MariaDB Corporation,2026-11-30T13:06:52Z,mariadb-TafzeelShams,open,MDEV-42647 : Non-core dictionary tables not loaded with innodb_force_recovery=6,https://github.com/MariaDB/server/pull/6277
 6276,MariaDB Foundation,2026-11-30T08:57:36Z,MooSayed1,open,MDEV-40588 use-of-uninitialized-value in Field_blob::cached(bool*),https://github.com/MariaDB/server/pull/6276
 6275,MariaDB Corporation,2026-11-30T08:54:13Z,drrtuy,open,MTR tests were stored in an unreachable directory.,https://github.com/MariaDB/server/pull/6275
-6274,MariaDB Corporation,2026-11-30T06:12:57Z,janlindstrom,open,MDEV-42396 Setting wsrep_slave_threads while an applier thread exits …,https://github.com/MariaDB/server/pull/6274
+6274,MariaDB Corporation,2026-11-30T06:12:57Z,janlindstrom,closed,MDEV-42396 Setting wsrep_slave_threads while an applier thread exits …,https://github.com/MariaDB/server/pull/6274
 6273,MariaDB Corporation,2026-11-29T23:05:36Z,ayurchen,closed,"MDEV-41902 Dynamic SET GLOBAL wsrep_cluster_address='gcomm://' leaves wsrep_new_cluster stuck, so a later real address bootstraps instead of joining",https://github.com/MariaDB/server/pull/6273
 6272,MariaDB Foundation,2026-11-29T20:49:40Z,svoj,open,"MDEV-36100 - AI_EMBED(source[, server])",https://github.com/MariaDB/server/pull/6272
 6271,External Contribution,2026-11-29T14:28:36Z,LoayTarek5,open,MDEV-38504 Server crashes when setting a column default value to oracle sql_mode,https://github.com/MariaDB/server/pull/6271
@@ -63,7 +67,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 6235,MariaDB Corporation,2026-11-26T05:41:56Z,hemantdangi-gc,closed,MDEV-42492: galera_sst_mariabackup_plugin_dir asserts a non-portable match count,https://github.com/MariaDB/server/pull/6235
 6234,External Contribution,2026-11-26T04:13:51Z,Hayne01,open,MDEV-42453 Stack-buffer-overflow write in dynamic-column backwritenum on numeric key ≥ 7 digits,https://github.com/MariaDB/server/pull/6234
 6233,External Contribution,2026-11-26T01:41:01Z,immortal-jelly,closed,MDEV-40794: Dynamic Column Aggregate Name Pool Overflow,https://github.com/MariaDB/server/pull/6233
-6232,MariaDB Corporation,2026-11-26T00:46:45Z,vaintroub,open,"CI: Windows ARM64 - cache winflexbison3, tolerate choco failures, use RUNNER_TEMP",https://github.com/MariaDB/server/pull/6232
+6232,MariaDB Corporation,2026-11-26T00:46:45Z,vaintroub,closed,"CI: Windows ARM64 - cache winflexbison3, tolerate choco failures, use RUNNER_TEMP",https://github.com/MariaDB/server/pull/6232
 6231,MariaDB Corporation,2026-11-25T21:08:21Z,iMineLink,open,MDEV-21725 Log page reorganization as the ranges by which records moved,https://github.com/MariaDB/server/pull/6231
 6230,External Contribution,2026-11-25T20:12:34Z,xnervwang,open,MDEV-41924 Large ORDER BY and GROUP BY positions wrap to valid columns or truncated diagnostics,https://github.com/MariaDB/server/pull/6230
 6229,External Contribution,2026-11-25T17:04:53Z,mehul-raj5,closed,MDEV-42243 SIGSEGV in Item_sp::init_result_field() when a procedure is called a second time after the first call failed on a ROW TYPE OF return type,https://github.com/MariaDB/server/pull/6229
@@ -78,7 +82,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 6220,MariaDB Corporation,2026-11-25T06:50:19Z,Thirunarayanan,open,"MDEV-42382 ALTER IGNORE TABLE ADD PRIMARY KEY removes every row of a duplicate group, not just the extra rows",https://github.com/MariaDB/server/pull/6220
 6219,MariaDB Corporation,2026-11-25T06:13:35Z,dr-m,closed,MDEV-42354 SET GLOBAL innodb_log_file_size=OFF may break recovery,https://github.com/MariaDB/server/pull/6219
 6218,MariaDB Foundation,2026-11-25T04:47:21Z,grooverdan,open,MDEV-42438: RPM - wsrep sst scripts depend on openssl,https://github.com/MariaDB/server/pull/6218
-6217,MariaDB Corporation,2026-11-24T23:02:39Z,ayurchen,open,MGL-301 Add MTR tests and fix error reporting,https://github.com/MariaDB/server/pull/6217
+6217,MariaDB Corporation,2026-11-24T23:02:39Z,ayurchen,closed,MGL-301 Add MTR tests and fix error reporting,https://github.com/MariaDB/server/pull/6217
 6216,External Contribution,2026-11-24T22:10:29Z,SamarthPD-21,closed,"MDEV-21780 event_scheduler system variable's usage message doesn't mention the possible value ""ORIGINAL""",https://github.com/MariaDB/server/pull/6216
 6215,"External Contribution, Replication",2026-11-24T21:37:49Z,omda777,open,MDEV-41142: Deprecate rpl_semi_sync_master_trace_level and rpl_semi_sync_slave_trace_level,https://github.com/MariaDB/server/pull/6215
 6214,External Contribution,2026-11-24T21:35:31Z,arcivanov,open,MDEV-37347 SKIP LOCKED at lock wait timeout 0 rolls back the transaction,https://github.com/MariaDB/server/pull/6214
@@ -233,7 +237,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 6062,MariaDB Corporation,2026-11-03T07:55:47Z,mariadb-SusilBehera,closed,MDEV-41995 galera.MDEV-40727 result file has latin1 instead of utf8mb4,https://github.com/MariaDB/server/pull/6062
 6061,MariaDB Corporation,2026-11-03T05:04:50Z,janlindstrom,closed,MDEV-31300 Suppress RESET SLAVE's Using_Gtid note across galera tests,https://github.com/MariaDB/server/pull/6061
 6060,External Contribution,2026-11-03T01:01:26Z,Omar-Abdo1,open,MDEV-41868 SET col = IGNORE writes NULL in multi-table UPDATE,https://github.com/MariaDB/server/pull/6060
-6059,MariaDB Corporation,2026-11-02T20:58:31Z,vaintroub,open,MDEV-42002 PROXY header accepted after the first client packet,https://github.com/MariaDB/server/pull/6059
+6059,MariaDB Corporation,2026-11-02T20:58:31Z,vaintroub,closed,MDEV-42002 PROXY header accepted after the first client packet,https://github.com/MariaDB/server/pull/6059
 6058,"External Contribution, Replication",2026-11-02T20:40:04Z,Zeyadzahran,closed,MDEV-40743 slave does not retry connect in some cases even when master_retry_count=0 is set,https://github.com/MariaDB/server/pull/6058
 6057,External Contribution,2026-11-02T18:30:31Z,xnervwang,closed,"MDEV-42005 sys.diagnostics(), sys.ps_trace_thread() and sys.ps_trace_statement_digest() leave session sql_log_bin disabled",https://github.com/MariaDB/server/pull/6057
 6056,External Contribution,2026-11-02T17:56:17Z,xnervwang,open,MDEV-41977 UNIQUE HASH prefix on utf8mb4 TEXT allows rows with equal indexed prefixes,https://github.com/MariaDB/server/pull/6056
@@ -283,7 +287,7 @@ PR-number,labels,created_date,creator_username,status,PR-title,PR-URL
 6012,MariaDB Corporation,2026-10-27T20:51:16Z,mariadb-RexJohnston,open,MDEV-41632 UPPER(key_col) IN (constant subquery) does not use the index,https://github.com/MariaDB/server/pull/6012
 6011,MariaDB Corporation,2026-10-27T19:13:11Z,drrtuy,open,MDEV-4167 HyperLogLog Pluggable Data Type,https://github.com/MariaDB/server/pull/6011
 6010,MariaDB Corporation,2026-10-27T16:48:24Z,vaintroub,closed,Fixup be807b2d047: match GnuTLS only in SSL test skips,https://github.com/MariaDB/server/pull/6010
-6009,External Contribution,2026-10-27T15:35:04Z,chaitanya-bhardwaj,open,MDEV-41522 Fix column privilege checks in ON DUPLICATE KEY UPDATE,https://github.com/MariaDB/server/pull/6009
+6009,External Contribution,2026-10-27T15:35:04Z,chaitanya-bhardwaj,closed,MDEV-41522 Fix column privilege checks in ON DUPLICATE KEY UPDATE,https://github.com/MariaDB/server/pull/6009
 6008,MariaDB Corporation,2026-10-27T15:01:16Z,DaveGosselin-MariaDB,closed,MDEV-41746:  IN subquery accepted with OFFSET clause,https://github.com/MariaDB/server/pull/6008
 6007,MariaDB Corporation,2026-10-27T14:39:31Z,iMineLink,closed,MDEV-41844 Test innodb.buf_pool_resize_pcur_restore is flaky,https://github.com/MariaDB/server/pull/6007
 6006,MariaDB Corporation,2026-10-27T14:26:51Z,midenok,closed,Fix SSL test failures with GnuTLS client (11.4),https://github.com/MariaDB/server/pull/6006
