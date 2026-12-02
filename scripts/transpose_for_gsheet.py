@@ -30,7 +30,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 GSHEET_COLUMNS: list[tuple[str, str]] = [
     ("MariaDB.org Downloads", "Total mariadb.org downloads"),
-    ("Debian Popcon", "debian (no_files, recent, old)"),
+    ("Debian Popcon", "Debian machines with mariadb-server (daily avg)"),
     ("Docker Official Image Pulls", "Docker Official Image pulls monthly from robert's git repo"),
     ("Reddit Subscribers (MariaDB)", "Reddit Subscribers (MariaDB)"),
     ("X (Twitter) Foundation Followers", "X (Twitter Followers)"),
