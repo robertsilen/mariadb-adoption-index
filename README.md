@@ -35,7 +35,7 @@ The table below shows how a particular source is updated. "key" means the source
 | KPI                                    | Fetch Method          | Key  | Create Monthly    |
 |----------------------------------------|-----------------------|------|-------------------|
 | mariadb.org downloads                  | curl, historic        |      | raw2monthly.py    |
-| Debien popcon                          | curl, historic        |      | raw2monthly.py    |
+| Debian popcon                          | curl, historic        |      | raw2monthly.py    |
 | Docker official image pulls            | curl, daily           |      | wip               |
 | Github new PRs external                | fetch.py, historic    | key  | latest2monthly.py |
 | Github new PRs ext. unique user names  | fetch.py, historic    | key  | latest2monthly.py |
@@ -58,6 +58,8 @@ The table below shows how a particular source is updated. "key" means the source
 | X (Twitter)                            | manual                |      | wip               |
 
 **Github returning contributors** counts external contributors who submitted PRs in both the current and prior 12-month windows (contributor retention / stickiness).
+
+**Debian popcon** is the average number of machines per day that report `mariadb-server` installed in the [Debian popularity contest](https://popcon.debian.org/README): vote (used in the last month) + old + recent + no_files. Until December 2026 the monthly value was the sum of the daily no_files, old and recent counts, which left out the machines that use MariaDB regularly and depended on the number of days in the month. All history was recalculated with the new method.
 
 ### API-Key docs
 * [Github fine-grained personal access tokens](https://github.blog/security/application-security/introducing-fine-grained-personal-access-tokens-for-github/)
